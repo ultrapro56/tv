@@ -1,4 +1,30 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Mision bolsa magica (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8Hg3gYW2By2LoLtnSLCHPPWtdf2.jpg" group-title="→ VOD NAVIDAD ←",Mision bolsa magica (2026)
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288792.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Un Zoologico en casa " tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/syB5VhIhaBGodeeGvuYwlALy62C.jpg" group-title="→ VOD DRAMA ←",Un Zoologico en casa 
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288791.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Atrapada en las vacaciones (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg" group-title="→ VOD ESTRENOS 2026 ←",Atrapada en las vacaciones (2026)
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288790.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El cisne negro" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eJuoXzQPnBeiezrRsQCMjetS1fM.jpg" group-title="→ VOD DRAMA ←",El cisne negro
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288744.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La otra Reina " tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3meBxi8dC4rm1DBsCqbayGHbJl0.jpg" group-title="→ VOD ROMANCE ←",La otra Reina 
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288743.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Bob Esponja: Feliz Navidad, Sr. Plankton (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sZiPj77l3AzazIuZSckzat2stpy.jpg" group-title="→ VOD NAVIDAD ←",Bob Esponja: Feliz Navidad, Sr. Plankton (2026)
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288742.mkv
+#EXTINF:-1 tvg-id="" tvg-name="6 Espiritus" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rTwZWKjGVIt7a4pH3OUYeLk6lHs.jpg" group-title="→ VOD SUSPENSO ←",6 Espiritus
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288632.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Recuerdame" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9oBeAANY3xEidFsL43AvJWGxO9e.jpg" group-title="→ VOD DRAMA ←",Recuerdame
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288631.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The JLO Show (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6uc4X6ytnytrZ9cWP9NI6mihqdb.jpg" group-title="→ VOD CONCIERTOS ←",The JLO Show (2026)
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288617.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Maldita Trinidad (2025)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jyE4XUQLlApI0sqfbrY9i5zgFs8.jpg" group-title=" → VOD ESTRENOS 2025 ←",Maldita Trinidad (2025)
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288616.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El niño (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6wLVChqjN2qsZ3uolEmetkCuzeO.jpg" group-title="→ VOD ESTRENOS 2026 ←",El niño (2026)
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288613.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Quasimodo, l'âme de Paris (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4EEuqprSmPmQhgRfGlqzlL97R2b.jpg" group-title="→ VOD ESTRENOS 2026 ←",Quasimodo, l'âme de Paris (2026)
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288614.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Predicadores Mediaticos (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pnMVyfJevpBCpElzKglYb8pD3hf.jpg" group-title="→ VOD DOCUMENTALES ←",Predicadores Mediaticos (2026)
+http://23.153.217.158:8080/movie/933733838tv/a3603s/288615.mkv
 #EXTINF:-1 tvg-id="" tvg-name="The Mosquito Bowl (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg" group-title="→ VOD ESTRENOS 2026 ←",The Mosquito Bowl (2026)
 http://23.153.217.158:8080/movie/933733838tv/a3603s/288563.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Pacifico (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2cyYr8nWZ4CaWhpDttOm82ghr9M.jpg" group-title="→ VOD ESTRENOS 2026 ←",Pacifico (2026)
@@ -35123,8 +35149,6 @@ https://stream.telezeta.cl/live/index.m3u8?PlaylistM3UCL
 https://v4.tustreaming.cl/edusauriotv/index.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Poesia TV ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/1630_Poesia_TV.png" group-title="→ GEO CHILE (REGIONAL) ←",Poesia TV ✪ | CL
 https://5eaccbab48461.streamlock.net:1936/8222/8222/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Music PUQ ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/1473_Music_PUQ.png" group-title="→ GEO CHILE (REGIONAL) ←",Music PUQ ✪ | CL
-https://vdochile.com:3131/live/redupxprlive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Galactika Media ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/1282_Galactika_Media.png" group-title="→ GEO CHILE (REGIONAL) ←",Galactika Media ✪ | CL
 https://lbgo.bozztv.com/ssh101/ssh101/myevento20267/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Onda Radio TV ✪ | CL" tvg-logo="https://cdn.m3u.cl/logo/1005_Onda_Radio_TV.png" group-title="→ GEO CHILE (REGIONAL) ←",Onda Radio TV ✪ | CL
@@ -35751,8 +35775,6 @@ https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8?PlaylistM3UCL
 https://5eaccbab48461.streamlock.net:1936/8076/8076/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Recuerdos Retro TV" tvg-logo="https://cdn.m3u.cl/logo/521_Recuerdos_Retro_Radio_TV.png" group-title="→ MÚSICA ← ",Recuerdos Retro TV
 https://panel.tvstream.cl:1936/8034/8034/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="Music PUQ" tvg-logo="https://cdn.m3u.cl/logo/1473_Music_PUQ.png" group-title="→ MÚSICA ← ",Music PUQ
-https://vdochile.com:3131/live/redupxprlive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="TeleZeta Tropical" tvg-logo="https://cdn.m3u.cl/logo/1651_TeleZeta_Tropical.png" group-title="→ MÚSICA ← ",TeleZeta Tropical
 https://stream.telezeta.cl/live/index.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="M Music. TV" tvg-logo="https://cdn.m3u.cl/logo/1550_M_Music_TV.png" group-title="→ MÚSICA ← ",M Music. TV
@@ -48577,6 +48599,10 @@ http://23.153.217.158:8080/series/933733838tv/a3603s/288267.mkv
 http://23.153.217.158:8080/series/933733838tv/a3603s/288482.mkv
 #EXTINF:-1 tvg-id="" tvg-name="El Señor de los Anillos: Los anillos de poder S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qPvN1nNgWwPFdv2twj2tMEohEJ6.jpg" group-title="→ SERIES CIENCIA FICCIÓN ←",El Señor de los Anillos: Los anillos de poder S03 E06
 http://23.153.217.158:8080/series/933733838tv/a3603s/288483.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El Señor de los Anillos: Los anillos de poder S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1WS1fiAhvNrqw85nPaNtXKKc1xB.jpg" group-title="→ SERIES CIENCIA FICCIÓN ←",El Señor de los Anillos: Los anillos de poder S03 E07
+http://23.153.217.158:8080/series/933733838tv/a3603s/288745.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El Señor de los Anillos: Los anillos de poder S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9MGM4h43SWzrPYip9G0dDtcyvaq.jpg" group-title="→ SERIES CIENCIA FICCIÓN ←",El Señor de los Anillos: Los anillos de poder S03 E08
+http://23.153.217.158:8080/series/933733838tv/a3603s/288746.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Teresa S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5Thydptu5Ym3mq0XTGJXpdl624Y.jpg" group-title="→ TELENOVELAS ←",Teresa S01 E01
 http://23.153.217.158:8080/series/933733838tv/a3603s/15659.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Teresa S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5Thydptu5Ym3mq0XTGJXpdl624Y.jpg" group-title="→ TELENOVELAS ←",Teresa S01 E02
@@ -72885,234 +72911,220 @@ http://23.153.217.158:8080/series/933733838tv/a3603s/44399.mkv
 http://23.153.217.158:8080/series/933733838tv/a3603s/44400.mkv
 #EXTINF:-1 tvg-id="" tvg-name="The Gifted: Los elegidos S02 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/UcH3gE3xPRzTgTPQROHKHr7wUn.jpg" group-title="→ SERIES CIENCIA FICCIÓN ←",The Gifted: Los elegidos S02 E16
 http://23.153.217.158:8080/series/933733838tv/a3603s/44401.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zjpuy5ccYX5cUuMh6LpeqTxdzCD.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E01
-http://23.153.217.158:8080/series/933733838tv/a3603s/44496.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zjpuy5ccYX5cUuMh6LpeqTxdzCD.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E02
-http://23.153.217.158:8080/series/933733838tv/a3603s/44526.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l98p3w1BzpxHCrS1N01qSXqWF5I.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E03
-http://23.153.217.158:8080/series/933733838tv/a3603s/44497.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tLOUoUkR7KSt1qtGKWaM0KqfAy7.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E04
-http://23.153.217.158:8080/series/933733838tv/a3603s/44498.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mxZldkUwrbl1XvlAzGQPBube3BB.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E05
-http://23.153.217.158:8080/series/933733838tv/a3603s/44499.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k6xdJeQ392xiIVvsOGCGkl1K3w9.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E06
-http://23.153.217.158:8080/series/933733838tv/a3603s/44500.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9gxNf5drgUWYev9aAB1rPcFTV1o.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E07
-http://23.153.217.158:8080/series/933733838tv/a3603s/44501.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5s9rUMwRl5uePwiG6AmM1CaoxP5.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E08
-http://23.153.217.158:8080/series/933733838tv/a3603s/44502.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rylrgj25x7MWl42Vm7AIqLkPOB.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E09
-http://23.153.217.158:8080/series/933733838tv/a3603s/44503.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1QYWUHfyXoLseBnJ6BgynAGks87.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E10
-http://23.153.217.158:8080/series/933733838tv/a3603s/44504.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q3f3CMn4SZj1Pr1aEreYsaTDdfn.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E11
-http://23.153.217.158:8080/series/933733838tv/a3603s/44505.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pEYpOCfWGwPfFGWUUy5JcEf9SVz.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E12
-http://23.153.217.158:8080/series/933733838tv/a3603s/44506.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oWgfR65MToueoLCEFHRNJiFe7rk.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E13
-http://23.153.217.158:8080/series/933733838tv/a3603s/44507.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uWA8KeFL5scSPrTQFFjt2jfqkF2.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E14
-http://23.153.217.158:8080/series/933733838tv/a3603s/44508.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hSdMJ8UfErWIjOeYf38YMRnIth8.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E15
-http://23.153.217.158:8080/series/933733838tv/a3603s/44509.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3HNFNl0f9dIMMQulayy4t5vr0IG.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E16
-http://23.153.217.158:8080/series/933733838tv/a3603s/44510.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fzMK2KXdtlIkwvFkaPnd26s1csa.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E17
-http://23.153.217.158:8080/series/933733838tv/a3603s/44511.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iEqhEpKg7mVZktodDozV5s7XqZ7.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E18
-http://23.153.217.158:8080/series/933733838tv/a3603s/44512.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ePENrvdLYNk68hHeSnPtL1exxX6.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E19
-http://23.153.217.158:8080/series/933733838tv/a3603s/44513.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vC1SgyQMEWAdduDwcfSKeTd2nFB.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E20
-http://23.153.217.158:8080/series/933733838tv/a3603s/44514.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eiw6tOH4fQUf2VJoS0fndEgVpB6.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E21
-http://23.153.217.158:8080/series/933733838tv/a3603s/44515.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iuqh3qmkGq7dWLnCZwvCkB0VXXi.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E22
-http://23.153.217.158:8080/series/933733838tv/a3603s/44516.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bUeFr5YrgQz9GrBVONbujk82wJm.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E23
-http://23.153.217.158:8080/series/933733838tv/a3603s/44517.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3hlibCmChdH9N3mube2YnWFfgnm.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E24
-http://23.153.217.158:8080/series/933733838tv/a3603s/44518.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xIrpKc611FvJKcZ7OEWbVw4pv86.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E25
-http://23.153.217.158:8080/series/933733838tv/a3603s/44519.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E26" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5rtgdgZ0Yi6cu1AzGCjDdjjtNFD.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E26
-http://23.153.217.158:8080/series/933733838tv/a3603s/44520.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E27" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2fptc19nnuPTNCqBE7m9aHcfYC1.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E27
-http://23.153.217.158:8080/series/933733838tv/a3603s/44521.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E28" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AcUj7hGUf2rdLmN7PgFZuD9jhMA.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E28
-http://23.153.217.158:8080/series/933733838tv/a3603s/44522.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E29" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9cx6ljY3iHIyMO6mQS2IKp6Tgub.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E29
-http://23.153.217.158:8080/series/933733838tv/a3603s/44523.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E30" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sSxTJcVegJ5qOz7F4dJSUOkEURY.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E30
-http://23.153.217.158:8080/series/933733838tv/a3603s/44524.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E31" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hMQZ3bORwJWCexc0320okJxPoXA.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E31
-http://23.153.217.158:8080/series/933733838tv/a3603s/44525.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E32" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hDugaSFPFECbX0hnaHfSQgjEvS2.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E32
-http://23.153.217.158:8080/series/933733838tv/a3603s/44527.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E33" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/epyI2Ki39ozy4Y04fqJ7KXnDCpj.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E33
-http://23.153.217.158:8080/series/933733838tv/a3603s/44528.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E34" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kfQsu2Qs8S93aXqpGL2rSYHymde.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E34
-http://23.153.217.158:8080/series/933733838tv/a3603s/44529.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E35" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/okwOI4O40okMaHwA87J9WNhVcrs.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E35
-http://23.153.217.158:8080/series/933733838tv/a3603s/44530.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E36" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kEWm0Hu7uIdTnDO9Bs6oyXJOMkb.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E36
-http://23.153.217.158:8080/series/933733838tv/a3603s/44531.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E37" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uv4l06JWOwzioLYlxXsF1ij3jc.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E37
-http://23.153.217.158:8080/series/933733838tv/a3603s/44532.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E38" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nnEXIaFjOLNuRphXOHZPJIdAjqX.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E38
-http://23.153.217.158:8080/series/933733838tv/a3603s/44533.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E39" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k65i6baVA4yk3pCfwPsf8kj9ttW.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E39
-http://23.153.217.158:8080/series/933733838tv/a3603s/44534.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E40" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1XipSzqUSxNosIeIFwviz9ave4Q.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E40
-http://23.153.217.158:8080/series/933733838tv/a3603s/44535.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E41" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oGjihmmH0b5e7DCh9kMpALTpB1r.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E41
-http://23.153.217.158:8080/series/933733838tv/a3603s/44536.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E42" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AqY9494Y2AbJFcYfdOvv9D4cx3l.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E42
-http://23.153.217.158:8080/series/933733838tv/a3603s/44537.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E43" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3Wt9YQxY7S0xQ2uZneVgZv6Jkz4.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E43
-http://23.153.217.158:8080/series/933733838tv/a3603s/44538.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E44" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z4xUDQu1B2JVr1aE3qjEOnubeWo.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E44
-http://23.153.217.158:8080/series/933733838tv/a3603s/44539.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E45" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kQHmCR33dA99PrEoSVlGq4OlFbl.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E45
-http://23.153.217.158:8080/series/933733838tv/a3603s/44540.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E46" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b2TcKfl49cgOUj8NBzQyIWdTkTF.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E46
-http://23.153.217.158:8080/series/933733838tv/a3603s/44541.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E47" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pYAxSyxyvZjCGX6UYC1GjrQbhwy.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E47
-http://23.153.217.158:8080/series/933733838tv/a3603s/44542.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E48" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3z7mfI7FqgOgdk0ecczsOaT5z6R.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E48
-http://23.153.217.158:8080/series/933733838tv/a3603s/44543.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E49" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1WdjDbXMJ8pExc8pqNBn6Hd4NGN.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E49
-http://23.153.217.158:8080/series/933733838tv/a3603s/44544.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E50" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4MobswHPFM7C0XWgSbTDAb5oXtY.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E50
-http://23.153.217.158:8080/series/933733838tv/a3603s/44545.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E51" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uFvffM67MibAJKSVYADaYCEFhME.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E51
-http://23.153.217.158:8080/series/933733838tv/a3603s/44546.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E52" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9neHVpqfbRBpBtdJk97VOSnBIpP.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E52
-http://23.153.217.158:8080/series/933733838tv/a3603s/44547.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E53" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6l4bC8CedZqagc8sFUy9WhoRAQC.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E53
-http://23.153.217.158:8080/series/933733838tv/a3603s/44548.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E54" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2JoWtyS3vmzOzqs9NXgXs3cswV5.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E54
-http://23.153.217.158:8080/series/933733838tv/a3603s/44549.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E55" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJhoxexyNh67xpOSF3SXFOBVxOE.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E55
-http://23.153.217.158:8080/series/933733838tv/a3603s/44550.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E56" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sqOLtOg5Zrbq8EXRBwJRvG8oplX.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E56
-http://23.153.217.158:8080/series/933733838tv/a3603s/44551.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E57" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rBGqBcEPfAOXmVbtQsZGyy09F8R.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E57
-http://23.153.217.158:8080/series/933733838tv/a3603s/44552.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E58" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/562f55ou4AqltHmrvzw3BORvwi.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E58
-http://23.153.217.158:8080/series/933733838tv/a3603s/44553.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E59" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o8poKV84QpK9rEBf5rbSuDgy74Q.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E59
-http://23.153.217.158:8080/series/933733838tv/a3603s/44554.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E60" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kwXIezypBtAnVfUzvndlfw8misR.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E60
-http://23.153.217.158:8080/series/933733838tv/a3603s/44555.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E61" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oICqvMRHqQRpBESiFesc3wImelX.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E61
-http://23.153.217.158:8080/series/933733838tv/a3603s/44556.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E62" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kFXtr0qnPi79PTN2NLjnKHUZV8A.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E62
-http://23.153.217.158:8080/series/933733838tv/a3603s/44557.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E63" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qw7O7X0DvebAw6RqVkBI9LQRcRS.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E63
-http://23.153.217.158:8080/series/933733838tv/a3603s/44558.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E64" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qwY2q1QhUWoC3kwY1tGfZoiH8Dc.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E64
-http://23.153.217.158:8080/series/933733838tv/a3603s/44559.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E65" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/awELOSGdMLpOkLUjKQf1nmbalKF.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E65
-http://23.153.217.158:8080/series/933733838tv/a3603s/44560.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E66" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/36qMK4jKtuZ53kRDyAMdfz6aA4K.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E66
-http://23.153.217.158:8080/series/933733838tv/a3603s/44561.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E67" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3HEIIUC1ZQf9kHXJa9fUrfb3nJm.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E67
-http://23.153.217.158:8080/series/933733838tv/a3603s/44562.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E68" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/JGspfTMqPlydnooClCuLl2hsjv.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E68
-http://23.153.217.158:8080/series/933733838tv/a3603s/44563.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E69" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mesOLMSRDJHblCXhXnhAYtOIDVM.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E69
-http://23.153.217.158:8080/series/933733838tv/a3603s/44564.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E70" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/duSZ74oXYpIOMVnjI3M0ZjobVUl.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E70
-http://23.153.217.158:8080/series/933733838tv/a3603s/44565.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E71" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/grGoQM2tdzFQomMtRHHYv38C8Ww.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E71
-http://23.153.217.158:8080/series/933733838tv/a3603s/44566.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E72" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z4uskyv7ZY8alIliOYbt9NgnoPj.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E72
-http://23.153.217.158:8080/series/933733838tv/a3603s/44567.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E73" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vVIEWhpyoSR6oW4tICiv7MokkOP.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E73
-http://23.153.217.158:8080/series/933733838tv/a3603s/44568.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E74" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/txXneBB1JHbqY74DzXFvW5FFyuD.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E74
-http://23.153.217.158:8080/series/933733838tv/a3603s/44569.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E75" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dxgwLJFVM0A38TxCdoXdGN2Dt3H.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E75
-http://23.153.217.158:8080/series/933733838tv/a3603s/44570.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E76" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e7qB038AGUNrwPQ85X04rcOsOA3.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E76
-http://23.153.217.158:8080/series/933733838tv/a3603s/44571.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E77" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dCqPSSSkajvqmOa4XZcOJbpnamb.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E77
-http://23.153.217.158:8080/series/933733838tv/a3603s/44572.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E78" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o3ixw7XR8pfn3WAmEvsLc9u2fUK.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E78
-http://23.153.217.158:8080/series/933733838tv/a3603s/44573.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E79" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5fmIlTdAYve43PVMpiS7edPTxEo.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E79
-http://23.153.217.158:8080/series/933733838tv/a3603s/44574.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E80" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/35Rd1A2JtO5b7jJ6tsIRIimoR7n.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E80
-http://23.153.217.158:8080/series/933733838tv/a3603s/44575.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E81" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qY1BL3jYRfQupapd9HguvDm7b7p.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E81
-http://23.153.217.158:8080/series/933733838tv/a3603s/44576.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E82" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7ilENkMQjCifpLY1mAniU0eeEhF.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E82
-http://23.153.217.158:8080/series/933733838tv/a3603s/44577.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E83" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/DXDoALqegjmucnUXQKMjKjyj2M.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E83
-http://23.153.217.158:8080/series/933733838tv/a3603s/44578.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E84" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dA5wfTLueUwp1qI6DhoLy3CdZhY.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E84
-http://23.153.217.158:8080/series/933733838tv/a3603s/44579.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E85" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mSzLYBXcgUhyom0t81T5RhNYtK2.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E85
-http://23.153.217.158:8080/series/933733838tv/a3603s/44580.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E86" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/biZbJlXwJdSUDsX6wiaY6OyQq9L.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E86
-http://23.153.217.158:8080/series/933733838tv/a3603s/44581.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E87" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dx6JbYQ8TBvkzH0lH2hklXCgpJd.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E87
-http://23.153.217.158:8080/series/933733838tv/a3603s/44582.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E88" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rbZnfxh25vvKWQ7gBSRrukEOihy.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E88
-http://23.153.217.158:8080/series/933733838tv/a3603s/44583.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E89" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2fF0goAVjuL44UxCtUinhmB4oJR.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E89
-http://23.153.217.158:8080/series/933733838tv/a3603s/44584.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E90" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kxZSnfNfUvBcv06RwLTPSvqjXB8.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E90
-http://23.153.217.158:8080/series/933733838tv/a3603s/44585.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E91" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ojEQFm7v0PGJscTrdqepPsFeBAN.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E91
-http://23.153.217.158:8080/series/933733838tv/a3603s/44586.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E92" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6LbpZimsOpm6jOhDy7yOkXYaZas.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E92
-http://23.153.217.158:8080/series/933733838tv/a3603s/44587.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E93" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1AQrNaTaf8DEnJxuqBXcje7ut2C.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E93
-http://23.153.217.158:8080/series/933733838tv/a3603s/44588.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E94" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uUhoE7OPmZ3EXzzPdKaDy9hudSr.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E94
-http://23.153.217.158:8080/series/933733838tv/a3603s/44589.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E95" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/slXMlOvfbuqEJ2IrL3fmzziYRyr.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E95
-http://23.153.217.158:8080/series/933733838tv/a3603s/44590.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E96" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o6SyDzbpMoBox7cHMw0GeVW1xck.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E96
-http://23.153.217.158:8080/series/933733838tv/a3603s/44591.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E97" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dx6JbYQ8TBvkzH0lH2hklXCgpJd.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E97
-http://23.153.217.158:8080/series/933733838tv/a3603s/44592.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E98" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6bpLLzzh3uIBNuOMBmTmvBEmkdd.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E98
-http://23.153.217.158:8080/series/933733838tv/a3603s/44593.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E99" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xP16bBouhe5gT8ysTmJbXkz6RPz.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E99
-http://23.153.217.158:8080/series/933733838tv/a3603s/44594.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E100" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2X6fuvlfOX48JFSRktEOMY06RRJ.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E100
-http://23.153.217.158:8080/series/933733838tv/a3603s/44595.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E101" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4eQTo4ycabW2rmsHdgSrOp9jCqz.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E101
-http://23.153.217.158:8080/series/933733838tv/a3603s/44596.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E102" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2Q7p32R5D4iBzoNmUpVhMfeobQp.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E102
-http://23.153.217.158:8080/series/933733838tv/a3603s/44597.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E103" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5vODDFhzSrzqgkXapLBCoXpfASD.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E103
-http://23.153.217.158:8080/series/933733838tv/a3603s/44598.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E104" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6tA1xbEsAfQJB2vyGSroEWoAvpX.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E104
-http://23.153.217.158:8080/series/933733838tv/a3603s/44599.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E105" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zdbvVaVjG0jtWwDXXqKcU3KyXh7.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E105
-http://23.153.217.158:8080/series/933733838tv/a3603s/44600.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E106" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cpr96e7XctRaRHwPvVFcLx5AHaH.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E106
-http://23.153.217.158:8080/series/933733838tv/a3603s/44601.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E107" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fAre0TvBvohMTEcMQnXhlmwOuDo.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E107
-http://23.153.217.158:8080/series/933733838tv/a3603s/44602.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E108" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6Zbq7N99yChXK7GK1NDw86nrs4G.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E108
-http://23.153.217.158:8080/series/933733838tv/a3603s/44603.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E109" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y5v8nFQteb1hZC1aJjcaWBYjAgi.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E109
-http://23.153.217.158:8080/series/933733838tv/a3603s/44604.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E110" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lfDyAeCKMAYRI5KJS6BhaOw8SKH.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E110
-http://23.153.217.158:8080/series/933733838tv/a3603s/44605.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E111" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cwexOxUOix270h2poSschYvAo8u.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E111
-http://23.153.217.158:8080/series/933733838tv/a3603s/44606.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E112" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xNyt7gxex6Tb0u05un38MY8jNBh.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E112
-http://23.153.217.158:8080/series/933733838tv/a3603s/44607.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E113" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v6xQKhApjwYoWWszLgooM6zDN6c.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E113
-http://23.153.217.158:8080/series/933733838tv/a3603s/44608.mp4
-#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E114" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/twXR5htF9n8Z8eskIJlK9xsR7Wx.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E114
-http://23.153.217.158:8080/series/933733838tv/a3603s/44609.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4YiTmaFh7LSibkHExzKiYExLCPa.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E01
+http://23.153.217.158:8080/series/933733838tv/a3603s/288641.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vXOIrpp3RwHzJ6bacU1P4RGfRgM.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E02
+http://23.153.217.158:8080/series/933733838tv/a3603s/288642.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qrGY0SpN5811Iuv16JnbKLSrmYd.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E03
+http://23.153.217.158:8080/series/933733838tv/a3603s/288643.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2BYhhk9VZGQhiMvx9Kr1oTMVYrE.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E04
+http://23.153.217.158:8080/series/933733838tv/a3603s/288644.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kfXi868C4TN0n9hMSsEe4O2DS14.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E05
+http://23.153.217.158:8080/series/933733838tv/a3603s/288645.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3k9i4L0PyLYksTLhQdrgSJQ0wCI.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E06
+http://23.153.217.158:8080/series/933733838tv/a3603s/288646.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fMd9mWkQM7wWIsBmYS1tE9MmIaO.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E07
+http://23.153.217.158:8080/series/933733838tv/a3603s/288647.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qzBflOSikdv3fbuxvAiv2CL1eWX.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E08
+http://23.153.217.158:8080/series/933733838tv/a3603s/288648.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8ZIplIPYRcJpifIqopjKkkT8QKT.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E09
+http://23.153.217.158:8080/series/933733838tv/a3603s/288649.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mi0Ccf1Lv6xm4CX08lWcHrQTX4G.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E10
+http://23.153.217.158:8080/series/933733838tv/a3603s/288650.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tcrYWuLJIx2bbLRFQDCePcUHrqW.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E11
+http://23.153.217.158:8080/series/933733838tv/a3603s/288651.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1PDPBxgxpYzoB745dUAe5w1QIiV.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E12
+http://23.153.217.158:8080/series/933733838tv/a3603s/288652.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/usEwbAsvb3CHZw5bIPeJmXmIMgK.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E13
+http://23.153.217.158:8080/series/933733838tv/a3603s/288653.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cv9M4xHVgXAREkhQLXtN1RmpoPP.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E14
+http://23.153.217.158:8080/series/933733838tv/a3603s/288654.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1Tz5foIR8lR3XCZaZynyLq9wJZJ.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E15
+http://23.153.217.158:8080/series/933733838tv/a3603s/288655.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lsQTbwtrmHOqMFLLX93rgvR4ZeM.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E16
+http://23.153.217.158:8080/series/933733838tv/a3603s/288656.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yUi5g26nIpn389lrm9BU2EjwMVa.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E17
+http://23.153.217.158:8080/series/933733838tv/a3603s/288657.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2lE13Pu0unavtccmsGokbivOrE1.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E18
+http://23.153.217.158:8080/series/933733838tv/a3603s/288658.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1gw0LngkpDTvZZlpNA4fyWMiF1S.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E19
+http://23.153.217.158:8080/series/933733838tv/a3603s/288659.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pbtdBlIL4OWMpW9zSZ8JhPqm3Iy.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E20
+http://23.153.217.158:8080/series/933733838tv/a3603s/288660.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qIFLaeIoHfLgAvu2MN7TcOAJ04X.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E21
+http://23.153.217.158:8080/series/933733838tv/a3603s/288661.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b6xEbiGzVqoNfkwklXeze13i1r3.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E22
+http://23.153.217.158:8080/series/933733838tv/a3603s/288662.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sOE3NEWT5dvOyVYKvjCQXeRgsxn.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E23
+http://23.153.217.158:8080/series/933733838tv/a3603s/288663.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/23xuap10gYeCDYEDPToDZvI7Qzm.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E24
+http://23.153.217.158:8080/series/933733838tv/a3603s/288664.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E25" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x2nAFdua8MfzdE2AkxcVhIYoorY.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E25
+http://23.153.217.158:8080/series/933733838tv/a3603s/288665.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E26" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kPDbnPkFJ4gqOj4dCr9H2hCLRQo.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E26
+http://23.153.217.158:8080/series/933733838tv/a3603s/288666.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E27" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/alO4sKRKtzMTz5VN6t94V2EN93A.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E27
+http://23.153.217.158:8080/series/933733838tv/a3603s/288667.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E28" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/PZJqdhjslpCUbyccxFeOlbKcr4.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E28
+http://23.153.217.158:8080/series/933733838tv/a3603s/288668.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E29" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7pra5r0bhBtR5z3vZ0YAacVSzTn.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E29
+http://23.153.217.158:8080/series/933733838tv/a3603s/288669.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E30" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gTYfBD1a8plC2gJN0pbtE4jDOWt.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E30
+http://23.153.217.158:8080/series/933733838tv/a3603s/288670.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E31" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kQs7zsgZYycM7NvlDEnL33DTQXj.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E31
+http://23.153.217.158:8080/series/933733838tv/a3603s/288671.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E32" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/55nj1D24CgJpV4LlWBUI9DrZnRn.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E32
+http://23.153.217.158:8080/series/933733838tv/a3603s/288672.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E33" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mNSuOh7HpSC1pd3TyTV9RTSC1vZ.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E33
+http://23.153.217.158:8080/series/933733838tv/a3603s/288673.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E34" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fYGwwt5GpwMzgdzclGACFZRyq1V.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E34
+http://23.153.217.158:8080/series/933733838tv/a3603s/288674.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E35" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rCmE0AyFKoju2akJbYlegAsHFRV.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E35
+http://23.153.217.158:8080/series/933733838tv/a3603s/288675.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E36" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yoABuFAL2xW2imSQnktdJk9idIp.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E36
+http://23.153.217.158:8080/series/933733838tv/a3603s/288676.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E37" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a88SxmdLzX8x7N0cyZD9VDbZqll.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E37
+http://23.153.217.158:8080/series/933733838tv/a3603s/288677.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E38" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xVDWzdAyhkAQpSHYLfaTTcXvKWH.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E38
+http://23.153.217.158:8080/series/933733838tv/a3603s/288678.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E39" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dLCj9qr9fmbG3VnQ7M5QZIPC6Xf.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E39
+http://23.153.217.158:8080/series/933733838tv/a3603s/288679.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E40" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q1YFTVLxCyXbWJFkqhELV9jlnfP.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E40
+http://23.153.217.158:8080/series/933733838tv/a3603s/288680.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E41" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hQGwTzsxyKluwOmBEcq06PJ4bC4.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E41
+http://23.153.217.158:8080/series/933733838tv/a3603s/288681.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E42" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qwS8mg2s6yib5lL2jPx4tXMKOpX.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E42
+http://23.153.217.158:8080/series/933733838tv/a3603s/288682.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E43" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/syM6l7de3ExVwYi0bSMb62d7uf7.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E43
+http://23.153.217.158:8080/series/933733838tv/a3603s/288683.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E44" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/moOfPizyV9OaVq8YsJjLypWVXO6.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E44
+http://23.153.217.158:8080/series/933733838tv/a3603s/288684.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E45" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8ZWbyQWxPWx223ghuP87614WUYD.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E45
+http://23.153.217.158:8080/series/933733838tv/a3603s/288685.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E46" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xiFTekF3MlgUAfkitWuF9Yt4NnY.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E46
+http://23.153.217.158:8080/series/933733838tv/a3603s/288686.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E47" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r4rOLIAnW8KImfVLuDJEYw2yKH9.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E47
+http://23.153.217.158:8080/series/933733838tv/a3603s/288687.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E48" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gE9blofUxDNzdGU5lIUlzkWJemp.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E48
+http://23.153.217.158:8080/series/933733838tv/a3603s/288688.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E49" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dpcIqv7TfEyCJsvJ3qwr83JYG9b.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E49
+http://23.153.217.158:8080/series/933733838tv/a3603s/288689.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E50" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kA9VKMRliiPdSEZzM6IRZYIu1Ne.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E50
+http://23.153.217.158:8080/series/933733838tv/a3603s/288690.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E51" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hGsdeLDPtG9KBfApMPbnechlOBk.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E51
+http://23.153.217.158:8080/series/933733838tv/a3603s/288691.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E52" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bEbqREm6BL2sEsG3lIt6EhMa7ss.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E52
+http://23.153.217.158:8080/series/933733838tv/a3603s/288692.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E53" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f1yfHvg5Xe9OReVzWQfEZTsshnG.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E53
+http://23.153.217.158:8080/series/933733838tv/a3603s/288693.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E54" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sTfdlmSxJQWZtp1aHZY4TNn1rFu.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E54
+http://23.153.217.158:8080/series/933733838tv/a3603s/288694.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E55" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2izP1HIwSwVfhj0dtifbbuc9nh2.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E55
+http://23.153.217.158:8080/series/933733838tv/a3603s/288695.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E56" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7sC96rje1RT9oHt6xBGZlp3tBfx.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E56
+http://23.153.217.158:8080/series/933733838tv/a3603s/288696.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E57" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jut7BZaENudSBmsccEjnzRMoIgn.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E57
+http://23.153.217.158:8080/series/933733838tv/a3603s/288697.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E58" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iH21wASBoACkenRgPq5d2LnWLYw.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E58
+http://23.153.217.158:8080/series/933733838tv/a3603s/288698.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E59" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xPO4VJdAvNFhNunSnMR2sYnr4Tu.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E59
+http://23.153.217.158:8080/series/933733838tv/a3603s/288699.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E60" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cMTnyjrQKgsppmLyTKGmZDbAQlA.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E60
+http://23.153.217.158:8080/series/933733838tv/a3603s/288700.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E61" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h5ZVLDWnza9ZWMrOf2KW5xx54sl.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E61
+http://23.153.217.158:8080/series/933733838tv/a3603s/288701.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E62" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/91tfIKp2cuWEa408RXeOnZDsiCM.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E62
+http://23.153.217.158:8080/series/933733838tv/a3603s/288702.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E63" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qz9vWftK6JG09ihZRzTPOKgh1GZ.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E63
+http://23.153.217.158:8080/series/933733838tv/a3603s/288703.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E64" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1EDRbQ7pJ5c8uEslpmq3fVOExea.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E64
+http://23.153.217.158:8080/series/933733838tv/a3603s/288704.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E65" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/maQEnMYmJVXerfzvyvAdPX3xuKt.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E65
+http://23.153.217.158:8080/series/933733838tv/a3603s/288705.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E66" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bSgbDUCVGP0bcCqIKGaW390uK4k.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E66
+http://23.153.217.158:8080/series/933733838tv/a3603s/288706.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E67" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6FBFMfYuiJmCinC4Wsa4lOpbAmK.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E67
+http://23.153.217.158:8080/series/933733838tv/a3603s/288707.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E68" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/txXneBB1JHbqY74DzXFvW5FFyuD.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E68
+http://23.153.217.158:8080/series/933733838tv/a3603s/288708.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E69" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dxgwLJFVM0A38TxCdoXdGN2Dt3H.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E69
+http://23.153.217.158:8080/series/933733838tv/a3603s/288709.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E70" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e7qB038AGUNrwPQ85X04rcOsOA3.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E70
+http://23.153.217.158:8080/series/933733838tv/a3603s/288710.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E71" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dCqPSSSkajvqmOa4XZcOJbpnamb.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E71
+http://23.153.217.158:8080/series/933733838tv/a3603s/288711.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E72" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5fmIlTdAYve43PVMpiS7edPTxEo.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E72
+http://23.153.217.158:8080/series/933733838tv/a3603s/288712.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E73" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/35Rd1A2JtO5b7jJ6tsIRIimoR7n.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E73
+http://23.153.217.158:8080/series/933733838tv/a3603s/288713.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E74" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qY1BL3jYRfQupapd9HguvDm7b7p.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E74
+http://23.153.217.158:8080/series/933733838tv/a3603s/288714.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E75" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7ilENkMQjCifpLY1mAniU0eeEhF.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E75
+http://23.153.217.158:8080/series/933733838tv/a3603s/288715.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E76" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/DXDoALqegjmucnUXQKMjKjyj2M.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E76
+http://23.153.217.158:8080/series/933733838tv/a3603s/288716.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E77" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dA5wfTLueUwp1qI6DhoLy3CdZhY.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E77
+http://23.153.217.158:8080/series/933733838tv/a3603s/288717.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E78" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mSzLYBXcgUhyom0t81T5RhNYtK2.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E78
+http://23.153.217.158:8080/series/933733838tv/a3603s/288718.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E79" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/biZbJlXwJdSUDsX6wiaY6OyQq9L.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E79
+http://23.153.217.158:8080/series/933733838tv/a3603s/288719.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E80" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dx6JbYQ8TBvkzH0lH2hklXCgpJd.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E80
+http://23.153.217.158:8080/series/933733838tv/a3603s/288720.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E81" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rbZnfxh25vvKWQ7gBSRrukEOihy.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E81
+http://23.153.217.158:8080/series/933733838tv/a3603s/288721.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E82" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2fF0goAVjuL44UxCtUinhmB4oJR.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E82
+http://23.153.217.158:8080/series/933733838tv/a3603s/288722.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E83" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kxZSnfNfUvBcv06RwLTPSvqjXB8.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E83
+http://23.153.217.158:8080/series/933733838tv/a3603s/288723.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E84" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ojEQFm7v0PGJscTrdqepPsFeBAN.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E84
+http://23.153.217.158:8080/series/933733838tv/a3603s/288751.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E85" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6LbpZimsOpm6jOhDy7yOkXYaZas.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E85
+http://23.153.217.158:8080/series/933733838tv/a3603s/288752.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E86" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1AQrNaTaf8DEnJxuqBXcje7ut2C.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E86
+http://23.153.217.158:8080/series/933733838tv/a3603s/288753.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E87" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uUhoE7OPmZ3EXzzPdKaDy9hudSr.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E87
+http://23.153.217.158:8080/series/933733838tv/a3603s/288754.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E88" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/slXMlOvfbuqEJ2IrL3fmzziYRyr.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E88
+http://23.153.217.158:8080/series/933733838tv/a3603s/288755.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E89" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o6SyDzbpMoBox7cHMw0GeVW1xck.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E89
+http://23.153.217.158:8080/series/933733838tv/a3603s/288756.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E90" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dx6JbYQ8TBvkzH0lH2hklXCgpJd.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E90
+http://23.153.217.158:8080/series/933733838tv/a3603s/288757.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E91" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6bpLLzzh3uIBNuOMBmTmvBEmkdd.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E91
+http://23.153.217.158:8080/series/933733838tv/a3603s/288758.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E92" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xP16bBouhe5gT8ysTmJbXkz6RPz.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E92
+http://23.153.217.158:8080/series/933733838tv/a3603s/288759.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E93" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2X6fuvlfOX48JFSRktEOMY06RRJ.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E93
+http://23.153.217.158:8080/series/933733838tv/a3603s/288760.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E94" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4eQTo4ycabW2rmsHdgSrOp9jCqz.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E94
+http://23.153.217.158:8080/series/933733838tv/a3603s/288761.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E95" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2Q7p32R5D4iBzoNmUpVhMfeobQp.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E95
+http://23.153.217.158:8080/series/933733838tv/a3603s/288762.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E96" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5vODDFhzSrzqgkXapLBCoXpfASD.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E96
+http://23.153.217.158:8080/series/933733838tv/a3603s/288763.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E97" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6tA1xbEsAfQJB2vyGSroEWoAvpX.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E97
+http://23.153.217.158:8080/series/933733838tv/a3603s/288764.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E98" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zdbvVaVjG0jtWwDXXqKcU3KyXh7.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E98
+http://23.153.217.158:8080/series/933733838tv/a3603s/288765.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E99" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cpr96e7XctRaRHwPvVFcLx5AHaH.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E99
+http://23.153.217.158:8080/series/933733838tv/a3603s/288766.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E100" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fAre0TvBvohMTEcMQnXhlmwOuDo.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E100
+http://23.153.217.158:8080/series/933733838tv/a3603s/288767.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E101" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6Zbq7N99yChXK7GK1NDw86nrs4G.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E101
+http://23.153.217.158:8080/series/933733838tv/a3603s/288768.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E102" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y5v8nFQteb1hZC1aJjcaWBYjAgi.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E102
+http://23.153.217.158:8080/series/933733838tv/a3603s/288769.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E103" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lfDyAeCKMAYRI5KJS6BhaOw8SKH.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E103
+http://23.153.217.158:8080/series/933733838tv/a3603s/288770.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E104" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cwexOxUOix270h2poSschYvAo8u.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E104
+http://23.153.217.158:8080/series/933733838tv/a3603s/288771.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E105" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xNyt7gxex6Tb0u05un38MY8jNBh.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E105
+http://23.153.217.158:8080/series/933733838tv/a3603s/288772.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E106" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v6xQKhApjwYoWWszLgooM6zDN6c.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E106
+http://23.153.217.158:8080/series/933733838tv/a3603s/288773.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco S01 E107" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/twXR5htF9n8Z8eskIJlK9xsR7Wx.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Los Caballeros del Zodiaco S01 E107
+http://23.153.217.158:8080/series/933733838tv/a3603s/288774.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Machos alfa S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zvLtQXzBAmOMMoWMlySXawu5txm.jpg" group-title="→ SERIES COMEDIA ←",Machos alfa S01 E01
 http://23.153.217.158:8080/series/933733838tv/a3603s/44610.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Machos alfa S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pYkyGdn3VRPI5VT5wx6WvV9p7f6.jpg" group-title="→ SERIES COMEDIA ←",Machos alfa S01 E02
@@ -86977,6 +86989,22 @@ http://23.153.217.158:8080/series/933733838tv/a3603s/276499.mp4
 http://23.153.217.158:8080/series/933733838tv/a3603s/276500.mp4
 #EXTINF:-1 tvg-id="" tvg-name="The Walking Dead: Dead City S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/azNQHorYP0wJErLwZVhXPb4GeMS.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",The Walking Dead: Dead City S02 E08
 http://23.153.217.158:8080/series/933733838tv/a3603s/276501.mp4
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead: Dead City S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dcO4IMU4tJHWCX0t2ALwD6479SP.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",The Walking Dead: Dead City S03 E01
+http://23.153.217.158:8080/series/933733838tv/a3603s/288781.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead: Dead City S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2GjlGNzOVC3EOi6MD3Jw7wi40Nd.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",The Walking Dead: Dead City S03 E02
+http://23.153.217.158:8080/series/933733838tv/a3603s/288782.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead: Dead City S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/KkZiL0n05iJBnagKhjq15DaIzn.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",The Walking Dead: Dead City S03 E03
+http://23.153.217.158:8080/series/933733838tv/a3603s/288783.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead: Dead City S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jicNFjxKXbQtsCpPxYNh7Dndi4h.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",The Walking Dead: Dead City S03 E04
+http://23.153.217.158:8080/series/933733838tv/a3603s/288784.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead: Dead City S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z2F2b83SSeYPzK5oFA10PQ4FmSa.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",The Walking Dead: Dead City S03 E05
+http://23.153.217.158:8080/series/933733838tv/a3603s/288785.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead: Dead City S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bV2g3VjZHDp5s7D763DJBp0Di0p.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",The Walking Dead: Dead City S03 E06
+http://23.153.217.158:8080/series/933733838tv/a3603s/288786.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead: Dead City S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tGYPRNWwENoEa5k6ADJmuKVqHt8.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",The Walking Dead: Dead City S03 E07
+http://23.153.217.158:8080/series/933733838tv/a3603s/288787.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead: Dead City S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mDYH9CAZ6UluuFIQpM2rrmgLpO7.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",The Walking Dead: Dead City S03 E08
+http://23.153.217.158:8080/series/933733838tv/a3603s/288788.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Josué y la tierra prometida S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ciY0RaYIzKwt2nEQfVAXJyoxv3c.jpg" group-title="→ TELENOVELAS ←",Josué y la tierra prometida S01 E01
 http://23.153.217.158:8080/series/933733838tv/a3603s/55066.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Josué y la tierra prometida S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ciY0RaYIzKwt2nEQfVAXJyoxv3c.jpg" group-title="→ TELENOVELAS ←",Josué y la tierra prometida S01 E02
@@ -87479,6 +87507,8 @@ http://23.153.217.158:8080/series/933733838tv/a3603s/288485.mkv
 http://23.153.217.158:8080/series/933733838tv/a3603s/288486.mkv
 #EXTINF:-1 tvg-id="" tvg-name="The Chosen S06 E04" tvg-logo="https://image.tmdb.org/t/p/w300/ua4PG30UUSgp6qQJ6kf4S5VzoMQ.jpg" group-title="→ SERIES DRAMA ←",The Chosen S06 E04
 http://23.153.217.158:8080/series/933733838tv/a3603s/288518.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Chosen S06 E05" tvg-logo="https://image.tmdb.org/t/p/w300/xr8RN8H59OZ7HB5hjVVoB9QvNSO.jpg" group-title="→ SERIES DRAMA ←",The Chosen S06 E05
+http://23.153.217.158:8080/series/933733838tv/a3603s/288789.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Invisible S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5O80FUkR8q0igcJMHvvDWCLtFLC.jpg" group-title="→ SERIES CRIMEN ←",Invisible S01 E01
 http://23.153.217.158:8080/series/933733838tv/a3603s/55415.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Invisible S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oZVQ4DrybgaiiB5znk1d3Q9RsF7.jpg" group-title="→ SERIES CRIMEN ←",Invisible S01 E02
@@ -132691,6 +132721,8 @@ http://23.153.217.158:8080/series/933733838tv/a3603s/288088.mkv
 http://23.153.217.158:8080/series/933733838tv/a3603s/288515.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Marshals: Una historia de Yellowstone S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bl7eP6XOtQ8D3vtZGjUr7MdCdxh.jpg" group-title="→ SERIES DRAMA ←",Marshals: Una historia de Yellowstone S02 E07
 http://23.153.217.158:8080/series/933733838tv/a3603s/288516.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Marshals: Una historia de Yellowstone S02 E08" tvg-logo="https://image.tmdb.org/t/p/w300/bQW85uXevrfYEmEzDuq6nf27aO1.jpg" group-title="→ SERIES DRAMA ←",Marshals: Una historia de Yellowstone S02 E08
+http://23.153.217.158:8080/series/933733838tv/a3603s/288749.mkv
 #EXTINF:-1 tvg-id="" tvg-name="The Madison S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jhexpLezkqu1BSemG8ZK3yXpUux.jpg" group-title="→ SERIES DRAMA ←",The Madison S01 E01
 http://23.153.217.158:8080/series/933733838tv/a3603s/280394.mkv
 #EXTINF:-1 tvg-id="" tvg-name="The Madison S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4hwfnPYxNm4GY3WbNa6U9oOJKFl.jpg" group-title="→ SERIES DRAMA ←",The Madison S01 E02
@@ -137683,6 +137715,8 @@ http://23.153.217.158:8080/series/933733838tv/a3603s/288217.mkv
 http://23.153.217.158:8080/series/933733838tv/a3603s/288400.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Dragon Ball Super: Beerus S01 E06" tvg-logo="https://image.tmdb.org/t/p/w300/HRUpfmOQxRyJKKjFQQ2OI8piJp.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Dragon Ball Super: Beerus S01 E06
 http://23.153.217.158:8080/series/933733838tv/a3603s/288511.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dragon Ball Super: Beerus S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/mtod3o0LMacYe8qUYYjWRsRN0Bl.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Dragon Ball Super: Beerus S01 E07
+http://23.153.217.158:8080/series/933733838tv/a3603s/288747.mkv
 #EXTINF:-1 tvg-id="" tvg-name="VisionQuest S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zNV1OOF71fzTYand5duFx3uaWlE.jpg" group-title="→ SERIES MARVEL ←",VisionQuest S01 E01
 http://23.153.217.158:8080/series/933733838tv/a3603s/286225.mkv
 #EXTINF:-1 tvg-id="" tvg-name="VisionQuest S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sPFlMWA0YzOfuwys7BumrOJP5HR.jpg" group-title="→ SERIES MARVEL ←",VisionQuest S01 E02
@@ -138117,6 +138151,8 @@ http://23.153.217.158:8080/series/933733838tv/a3603s/288116.mkv
 http://23.153.217.158:8080/series/933733838tv/a3603s/288268.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Phony: La otra madre S01 E06" tvg-logo="https://image.tmdb.org/t/p/w300/bTiA0vsdQI7CLGBjZi6bV9ynl4F.jpg" group-title="→ SERIES MISTERIO ←",Phony: La otra madre S01 E06
 http://23.153.217.158:8080/series/933733838tv/a3603s/288512.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Phony: La otra madre S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/5NQzMpGbULJZI1I6wY9GDNhUA2K.jpg" group-title="→ SERIES MISTERIO ←",Phony: La otra madre S01 E07
+http://23.153.217.158:8080/series/933733838tv/a3603s/288748.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Los Crímenes Del Cementerio De Animales - Una Historia De Terror S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bHU0DiZCLECD6YAlCeCOxkQIJhT.jpg" group-title="→ SERIES DOCUMENTALES ←",Los Crímenes Del Cementerio De Animales - Una Historia De Terror S01 E01
 http://23.153.217.158:8080/series/933733838tv/a3603s/287853.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Los Crímenes Del Cementerio De Animales - Una Historia De Terror S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tkSnVMwWPMM2WCPUkyMjo6ByyY2.jpg" group-title="→ SERIES DOCUMENTALES ←",Los Crímenes Del Cementerio De Animales - Una Historia De Terror S01 E02
@@ -138393,6 +138429,8 @@ http://23.153.217.158:8080/series/933733838tv/a3603s/288222.mp4
 http://23.153.217.158:8080/series/933733838tv/a3603s/288404.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Nocturno S01 E05" tvg-logo="https://image.tmdb.org/t/p/w300/jGR7CA15Vwx9W84iBWf9CuVLx6J.jpg" group-title="→ SERIES CRIMEN ←",Nocturno S01 E05
 http://23.153.217.158:8080/series/933733838tv/a3603s/288517.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Nocturno S01 E06" tvg-logo="https://image.tmdb.org/t/p/w300/lu2M0MmgDxI9GK319Eq7bPQLhNx.jpg" group-title="→ SERIES CRIMEN ←",Nocturno S01 E06
+http://23.153.217.158:8080/series/933733838tv/a3603s/288750.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Un reves inesperado S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y0ItvtlpBA2ni5E4uuUnljB4jxf.jpg" group-title="→ SERIES MISTERIO ←",Un reves inesperado S01 E01
 http://23.153.217.158:8080/series/933733838tv/a3603s/288142.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Un reves inesperado S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/29c8d8oL1RqyXZ8zBpwWFbLQY6w.jpg" group-title="→ SERIES MISTERIO ←",Un reves inesperado S01 E02
@@ -138921,3 +138959,179 @@ http://23.153.217.158:8080/series/933733838tv/a3603s/288610.mkv
 http://23.153.217.158:8080/series/933733838tv/a3603s/288611.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Sword Art Online S02 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gt2yB4qmF96FQHSwbBEuYwTUon1.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Sword Art Online S02 E24
 http://23.153.217.158:8080/series/933733838tv/a3603s/288612.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kcJaaC9NKsF022ovQGgTfiJo8nM.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E01
+http://23.153.217.158:8080/series/933733838tv/a3603s/288618.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hmx6kT7HSqHgxdKuba8OTsTkdxb.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E02
+http://23.153.217.158:8080/series/933733838tv/a3603s/288619.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1CzVLZc7tKaG7Z3hZhY4pXmL0AP.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E03
+http://23.153.217.158:8080/series/933733838tv/a3603s/288620.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q941Rd7jQS67Ay7HpMh6WFQmOcz.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E04
+http://23.153.217.158:8080/series/933733838tv/a3603s/288621.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iArM0Sva1T960LMVkeOzM7YMXIa.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E05
+http://23.153.217.158:8080/series/933733838tv/a3603s/288622.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vQ5JQyXjXu1F8qeKPL5wIIvzVhG.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E06
+http://23.153.217.158:8080/series/933733838tv/a3603s/288623.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qrpZ3gasvJcTKs1otjtfRVan5Ym.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E07
+http://23.153.217.158:8080/series/933733838tv/a3603s/288624.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lVzH4DdyeXUgHCuDHzqtuhc6FDY.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E08
+http://23.153.217.158:8080/series/933733838tv/a3603s/288625.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sAPsKsNKmUKiTEpdC2sV6KQI73u.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E09
+http://23.153.217.158:8080/series/933733838tv/a3603s/288626.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xdFnC70sFdGI4kREYxEK2ECO9Pg.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E10
+http://23.153.217.158:8080/series/933733838tv/a3603s/288627.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uhEcWsgYx743Vfm87WU6ASdFmS8.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E11
+http://23.153.217.158:8080/series/933733838tv/a3603s/288628.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fxR94IGagQWVVf2Mz6wwAmjCP3k.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E12
+http://23.153.217.158:8080/series/933733838tv/a3603s/288629.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gyrNdeaGFXyGfuRvOOaJyHCLsJR.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S01 E13
+http://23.153.217.158:8080/series/933733838tv/a3603s/288630.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rheGE2ZmPUZxS1Ev9J86biUsq3i.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S02 E01
+http://23.153.217.158:8080/series/933733838tv/a3603s/288633.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fOAJSKRrfjwNrW5tkAjzTl9XT8j.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S02 E02
+http://23.153.217.158:8080/series/933733838tv/a3603s/288634.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7zix5S4WQXMxLVDosfHR6OA6Hex.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S02 E03
+http://23.153.217.158:8080/series/933733838tv/a3603s/288635.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y2LHdQGi6cpQlTFxYp0YfobnFzn.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S02 E04
+http://23.153.217.158:8080/series/933733838tv/a3603s/288636.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i1z6Yoek6WaaTfuhvODJQHVO6vB.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S02 E05
+http://23.153.217.158:8080/series/933733838tv/a3603s/288637.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5R9g0R2nLPR6tpVW3S0ANSvcvTO.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S02 E06
+http://23.153.217.158:8080/series/933733838tv/a3603s/288638.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tEez13UY19mpWOYCBk1Vo92shaX.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S02 E07
+http://23.153.217.158:8080/series/933733838tv/a3603s/288639.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La chica nueva S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s9D1y5yl7mPs5470gOS8gNuAtLC.jpg" group-title="→ SERIES DRAMA ←",La chica nueva S02 E08
+http://23.153.217.158:8080/series/933733838tv/a3603s/288640.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cWVDYshnwrhhvwlhSs8YFosbkvC.jpg" group-title="→ SERIES DRAMA ←",Glitch S01 E01
+http://23.153.217.158:8080/series/933733838tv/a3603s/288724.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jwDC1TDcf8WxXYdprL8Vq74Vc2j.jpg" group-title="→ SERIES DRAMA ←",Glitch S01 E02
+http://23.153.217.158:8080/series/933733838tv/a3603s/288725.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ee4F9bXHZAzpCjcBRrHrhBg1xQy.jpg" group-title="→ SERIES DRAMA ←",Glitch S01 E03
+http://23.153.217.158:8080/series/933733838tv/a3603s/288726.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/auBmamPzR8xBP9chD2DKhi9YX3e.jpg" group-title="→ SERIES DRAMA ←",Glitch S01 E04
+http://23.153.217.158:8080/series/933733838tv/a3603s/288727.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nhMwHAKtYJBHxMcitsQCALNn2Xr.jpg" group-title="→ SERIES DRAMA ←",Glitch S01 E05
+http://23.153.217.158:8080/series/933733838tv/a3603s/288728.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gLj6f7JWjRWiViK86mitNvA6zLv.jpg" group-title="→ SERIES DRAMA ←",Glitch S01 E06
+http://23.153.217.158:8080/series/933733838tv/a3603s/288729.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jfEIBPl6UA4UhZI8Ezylb7WYcIs.jpg" group-title="→ SERIES DRAMA ←",Glitch S02 E01
+http://23.153.217.158:8080/series/933733838tv/a3603s/288730.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zZKjiVTiogD5dYZjvvO0dU77NCz.jpg" group-title="→ SERIES DRAMA ←",Glitch S02 E02
+http://23.153.217.158:8080/series/933733838tv/a3603s/288731.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xDc1pVNSzx4axQVlBEUw5MJnKjC.jpg" group-title="→ SERIES DRAMA ←",Glitch S02 E03
+http://23.153.217.158:8080/series/933733838tv/a3603s/288732.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Lq7yxWDG4a60x8StStOktYFKeQ.jpg" group-title="→ SERIES DRAMA ←",Glitch S02 E04
+http://23.153.217.158:8080/series/933733838tv/a3603s/288733.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hmPFR5gDDwRvEhOfda8cjlbZqqC.jpg" group-title="→ SERIES DRAMA ←",Glitch S02 E05
+http://23.153.217.158:8080/series/933733838tv/a3603s/288734.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o70pRrYX3BZQvragMp4UrhYu1au.jpg" group-title="→ SERIES DRAMA ←",Glitch S02 E06
+http://23.153.217.158:8080/series/933733838tv/a3603s/288735.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k7z0Ci10Qhha4i1xNLqv6L9FROR.jpg" group-title="→ SERIES DRAMA ←",Glitch S03 E01
+http://23.153.217.158:8080/series/933733838tv/a3603s/288736.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mf5PE0OWGIjbToy1uD2llSCmkvq.jpg" group-title="→ SERIES DRAMA ←",Glitch S03 E02
+http://23.153.217.158:8080/series/933733838tv/a3603s/288737.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cX8qKXTQBpokPzHd1QWIzQnmTmX.jpg" group-title="→ SERIES DRAMA ←",Glitch S03 E03
+http://23.153.217.158:8080/series/933733838tv/a3603s/288738.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x364AsEm7awezOfpDsmDqiNskW0.jpg" group-title="→ SERIES DRAMA ←",Glitch S03 E04
+http://23.153.217.158:8080/series/933733838tv/a3603s/288739.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1BpYa3A0Li2lAKXLF2tTGiH3JN0.jpg" group-title="→ SERIES DRAMA ←",Glitch S03 E05
+http://23.153.217.158:8080/series/933733838tv/a3603s/288740.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Glitch S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bHn5BCXqpasTWtaIkwCeA5EDdPS.jpg" group-title="→ SERIES DRAMA ←",Glitch S03 E06
+http://23.153.217.158:8080/series/933733838tv/a3603s/288741.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El Turco S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lcj44Vk0J5uv0B0tPphqOraPrCb.jpg" group-title="→ SERIES ACCIÓN ←",El Turco S01 E01
+http://23.153.217.158:8080/series/933733838tv/a3603s/288775.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El Turco S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1QdvXyjUhCeCSL2opsMtxQyYB6G.jpg" group-title="→ SERIES ACCIÓN ←",El Turco S01 E02
+http://23.153.217.158:8080/series/933733838tv/a3603s/288776.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El Turco S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eywEJ0zQLFDPdi1qpixYamJj8I.jpg" group-title="→ SERIES ACCIÓN ←",El Turco S01 E03
+http://23.153.217.158:8080/series/933733838tv/a3603s/288777.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El Turco S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7SW6KaODzbRJrVJxuaVzGs0Bfmz.jpg" group-title="→ SERIES ACCIÓN ←",El Turco S01 E04
+http://23.153.217.158:8080/series/933733838tv/a3603s/288778.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El Turco S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9EziNffTXOz4y55WeFIXTQ88fIT.jpg" group-title="→ SERIES ACCIÓN ←",El Turco S01 E05
+http://23.153.217.158:8080/series/933733838tv/a3603s/288779.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El Turco S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/re2PSSzQZA56SOkE8arJ1pdNd4j.jpg" group-title="→ SERIES ACCIÓN ←",El Turco S01 E06
+http://23.153.217.158:8080/series/933733838tv/a3603s/288780.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Trinity S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q2jVcguiwPryz1VeNXO7x0pKnSg.jpg" group-title="→ SERIES CRIMEN ←",Trinity S01 E01
+http://23.153.217.158:8080/series/933733838tv/a3603s/288793.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Trinity S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/atLse9SIJExh74jqwdgQtZ1G8uW.jpg" group-title="→ SERIES CRIMEN ←",Trinity S01 E02
+http://23.153.217.158:8080/series/933733838tv/a3603s/288794.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Trinity S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3SRP2DHFx8cDvrenbljYQPeaqLE.jpg" group-title="→ SERIES CRIMEN ←",Trinity S01 E03
+http://23.153.217.158:8080/series/933733838tv/a3603s/288795.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Trinity S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bSFOqaGnmpos815mrZpu9ADXUPc.jpg" group-title="→ SERIES CRIMEN ←",Trinity S01 E04
+http://23.153.217.158:8080/series/933733838tv/a3603s/288796.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Trinity S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/odAc9i0Fz5gS3gvMN9inFkogLXJ.jpg" group-title="→ SERIES CRIMEN ←",Trinity S01 E05
+http://23.153.217.158:8080/series/933733838tv/a3603s/288797.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Trinity S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k2aYXHQwjhNhvlf9yIQKHRvJiAE.jpg" group-title="→ SERIES CRIMEN ←",Trinity S01 E06
+http://23.153.217.158:8080/series/933733838tv/a3603s/288798.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Trinity S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8Pa7PJJS2QKHA6JBIGOMWS9naWj.jpg" group-title="→ SERIES CRIMEN ←",Trinity S01 E07
+http://23.153.217.158:8080/series/933733838tv/a3603s/288799.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Normal people S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/btlBTbt55n2NuHn58cI0ZoHa55N.jpg" group-title="→ SERIES DRAMA ←",Normal people S01 E01
+http://23.153.217.158:8080/series/933733838tv/a3603s/288800.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Normal people S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wXFkaKqPlEl0HXtgfQjbTaAeQiQ.jpg" group-title="→ SERIES DRAMA ←",Normal people S01 E02
+http://23.153.217.158:8080/series/933733838tv/a3603s/288801.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Normal people S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1mW5jpfdFg0Ulabs3SGg9OpDwj6.jpg" group-title="→ SERIES DRAMA ←",Normal people S01 E03
+http://23.153.217.158:8080/series/933733838tv/a3603s/288802.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Normal people S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5fooKs1vCPO9QN71KSKEGF5uRGN.jpg" group-title="→ SERIES DRAMA ←",Normal people S01 E04
+http://23.153.217.158:8080/series/933733838tv/a3603s/288803.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Normal people S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xucwco1OjgIAmlwVBDEYhi6mEEH.jpg" group-title="→ SERIES DRAMA ←",Normal people S01 E05
+http://23.153.217.158:8080/series/933733838tv/a3603s/288804.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Normal people S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vjNvqKK5QAMPzdjNsNFhDinI5xf.jpg" group-title="→ SERIES DRAMA ←",Normal people S01 E06
+http://23.153.217.158:8080/series/933733838tv/a3603s/288805.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Normal people S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dfwOIh6SOfENmOtd3Jpu2IPBmMn.jpg" group-title="→ SERIES DRAMA ←",Normal people S01 E07
+http://23.153.217.158:8080/series/933733838tv/a3603s/288806.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Normal people S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pOlmsRjng6XiHnMMxHHwp0QKiaN.jpg" group-title="→ SERIES DRAMA ←",Normal people S01 E08
+http://23.153.217.158:8080/series/933733838tv/a3603s/288807.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Normal people S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2tijqQ16bQ6F0UwwY5UdPMbharY.jpg" group-title="→ SERIES DRAMA ←",Normal people S01 E09
+http://23.153.217.158:8080/series/933733838tv/a3603s/288808.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Normal people S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wPlgRpx4g2t3BfcHmRorpDaDRws.jpg" group-title="→ SERIES DRAMA ←",Normal people S01 E10
+http://23.153.217.158:8080/series/933733838tv/a3603s/288809.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Normal people S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iWpw5WwG291P9E41IDJa7ujMQuU.jpg" group-title="→ SERIES DRAMA ←",Normal people S01 E11
+http://23.153.217.158:8080/series/933733838tv/a3603s/288810.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Normal people S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a58mC3DEtU9iMuYrQ7vSKwlw8IP.jpg" group-title="→ SERIES DRAMA ←",Normal people S01 E12
+http://23.153.217.158:8080/series/933733838tv/a3603s/288811.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5shzicAg93gunAHftDL5VA7eyuW.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E01
+http://23.153.217.158:8080/series/933733838tv/a3603s/288812.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kVweRjSgCd0cKgYy6CxpxUA7Ix3.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E02
+http://23.153.217.158:8080/series/933733838tv/a3603s/288813.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lWSkmJEPSwHhxoroFJsDSCjdOUv.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E03
+http://23.153.217.158:8080/series/933733838tv/a3603s/288814.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2nIAd8AdqK4EupYHGyyREzfXnQG.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E04
+http://23.153.217.158:8080/series/933733838tv/a3603s/288815.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eAKIlg7XPb7UqRtIgGYNg1ReVeq.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E05
+http://23.153.217.158:8080/series/933733838tv/a3603s/288816.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bmUd4hpdI5GqmxPaddzZ0WpnPhO.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E06
+http://23.153.217.158:8080/series/933733838tv/a3603s/288817.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i45UWzUaK8WTFZwJm1RVYfR1Hwf.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E07
+http://23.153.217.158:8080/series/933733838tv/a3603s/288818.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMEerGukArhbFoYvJqI3yyT5Qrm.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E08
+http://23.153.217.158:8080/series/933733838tv/a3603s/288819.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1VrZJfFhCmrfRCS5QNhV0ujMM3r.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E09
+http://23.153.217.158:8080/series/933733838tv/a3603s/288820.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fCoW7Zwry4qTXdDYTkZZvcCWSpp.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E10
+http://23.153.217.158:8080/series/933733838tv/a3603s/288821.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vQ9YCPZ0W3JskE2h9JvEK1PlMOy.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E11
+http://23.153.217.158:8080/series/933733838tv/a3603s/288822.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/priGVXU6YFn2rT8Tsnxv4rgnQVJ.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E12
+http://23.153.217.158:8080/series/933733838tv/a3603s/288823.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/28HadJJ4CDl1xJNaZOd6uQR4QUQ.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E13
+http://23.153.217.158:8080/series/933733838tv/a3603s/288824.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ZfKFPeJj7tQ0TXAOkpk4QftzD5.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E14
+http://23.153.217.158:8080/series/933733838tv/a3603s/288825.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3P59TNM2iPjiaGrU56zJdOHSsXx.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E15
+http://23.153.217.158:8080/series/933733838tv/a3603s/288826.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5Mbhpt471qw5h2nXvRQr5a13r9x.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E16
+http://23.153.217.158:8080/series/933733838tv/a3603s/288827.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k5gHW7GRUHGUD3fbIBNrywwhxEb.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E17
+http://23.153.217.158:8080/series/933733838tv/a3603s/288828.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oxW8jseIHUnknbIUgF3y6uYfB43.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E18
+http://23.153.217.158:8080/series/933733838tv/a3603s/288829.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iFA7XeJg1WmhJeaowTMvHN5DHC3.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E19
+http://23.153.217.158:8080/series/933733838tv/a3603s/288830.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lEGhY9HH8wbaIWgc4eZMwFQzXXW.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E20
+http://23.153.217.158:8080/series/933733838tv/a3603s/288831.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uNPg7YkdhfOOjz5p3vlLCKgIXpK.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E21
+http://23.153.217.158:8080/series/933733838tv/a3603s/288832.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/44vNLdWXc9Z01MIC9eiD8EIsZws.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E22
+http://23.153.217.158:8080/series/933733838tv/a3603s/288833.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E23" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/10tsYQeHGaLTeUBEc8SsmKNo77S.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E23
+http://23.153.217.158:8080/series/933733838tv/a3603s/288834.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zezFjcxKjEU8TXUxzwBSER4rt4n.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E24
+http://23.153.217.158:8080/series/933733838tv/a3603s/288835.mkv
