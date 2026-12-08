@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="40 Acres (2025)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7KyhCIgkhIt7gIbnN666KHKJQCP.jpg" group-title=" → VOD ESTRENOS 2025 ←",40 Acres (2025)
+http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/288877.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Ocultos por la Luna " tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/72QkW7JATak8PjeYNmfgr6yQeXt.jpg" group-title="→ VOD SUSPENSO ←",Ocultos por la Luna 
+http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/288878.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Sueño de fuga" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l6V3TEoJlGh3ztAFxK2hemHfDJ2.jpg" group-title="→ VOD CLÁSICAS ←",Sueño de fuga
+http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/288879.mkv
 #EXTINF:-1 tvg-id="" tvg-name="La guerra de los últimos (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/flipeYd0sa4y4kpIc7Pn59JeBIj.jpg" group-title="→ VOD ESTRENOS 2026 ←",La guerra de los últimos (2026)
 http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/288845.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Man of War (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vt0RqHlqfUzeiBEVQvp43yY2076.jpg" group-title="→ VOD ESTRENOS 2026 ←",Man of War (2026)
@@ -10225,8 +10231,6 @@ http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/7367.mkv
 http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/7368.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Al borde del abismo (2012)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9TSMZdx0jmZLFRDMaJV81H8bsuo.jpg" group-title="→ VOD SUSPENSO ←",Al borde del abismo (2012)
 http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/7369.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Asesinato en el Expreso de Oriente (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v5F94xCSBrSDorvOQNHU4sqAcqZ.jpg" group-title="→ VOD CRIMEN ←",Asesinato en el Expreso de Oriente (2017)
-http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/7370.mkv
 #EXTINF:-1 tvg-id="" tvg-name="A la hora señalada (1995)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6tD6VyW4BeGwpvlX8oIxjFzjRHR.jpg" group-title="→ VOD SUSPENSO ←",A la hora señalada (1995)
 http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/7371.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Ahora son 13 (2007)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iczTMycAI1YXKOKFsBdcV1Ys7U.jpg" group-title="→ VOD CRIMEN ←",Ahora son 13 (2007)
@@ -12401,8 +12405,6 @@ http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/6194.mkv
 http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/6196.mkv
 #EXTINF:-1 tvg-id="" tvg-name="En el nombre del padre (1993)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xMsVcDtbcl1KGDe1am9djNFWfsD.jpg" group-title="→ VOD DRAMA ←",En el nombre del padre (1993)
 http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/6197.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Asesinato en el Expreso de Oriente (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v5F94xCSBrSDorvOQNHU4sqAcqZ.jpg" group-title="→ VOD DRAMA ←",Asesinato en el Expreso de Oriente (2017)
-http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/6198.mkv
 #EXTINF:-1 tvg-id="" tvg-name="El padre (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iKNxucmmThNLO192QX6Xr1S9CTt.jpg" group-title="→ VOD DRAMA ←",El padre (2020)
 http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/6200.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Vida de Este Chico (1993)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dA9FVuUx9o0WuJlFGNQh8HSHLk1.jpg" group-title="→ VOD DRAMA ←",Vida de Este Chico (1993)
@@ -35813,6 +35815,22 @@ http://23.153.217.158:8080/935917692tv/a4gqcz4/287849
 http://23.153.217.158:8080/935917692tv/a4gqcz4/287850
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Concerts 2" tvg-logo="http://213.145.87.11:90/Logos/musicchannel.png" group-title="→ MÚSICA ← ",Stingray Concerts 2
 http://23.153.217.158:8080/935917692tv/a4gqcz4/287880
+#EXTINF:-1 tvg-id="" tvg-name="DEP|  TNT SPORTS EN MAX (Eventos)" tvg-logo="https://entel.cdn.modyo.com/libraries/recursos/src/icon-lit/marcas/tnt-sports-max-1.png" group-title="TNT SPORTS EN MAX (eventos)",DEP|  TNT SPORTS EN MAX (Eventos)
+http://23.153.217.158:8080/935917692tv/a4gqcz4/288910
+#EXTINF:-1 tvg-id="" tvg-name="DEP| TNT SPORTS EN MAX (Eventos) 2MB" tvg-logo="https://entel.cdn.modyo.com/libraries/recursos/src/icon-lit/marcas/tnt-sports-max-1.png" group-title="TNT SPORTS EN MAX (eventos)",DEP| TNT SPORTS EN MAX (Eventos) 2MB
+http://23.153.217.158:8080/935917692tv/a4gqcz4/288911
+#EXTINF:-1 tvg-id="" tvg-name="DEP| MAX 2 (Eventos)" tvg-logo="https://entel.cdn.modyo.com/libraries/recursos/src/icon-lit/marcas/tnt-sports-max-1.png" group-title="TNT SPORTS EN MAX (eventos)",DEP| MAX 2 (Eventos)
+http://23.153.217.158:8080/935917692tv/a4gqcz4/288912
+#EXTINF:-1 tvg-id="" tvg-name="DEP|  MAX 3" tvg-logo="https://entel.cdn.modyo.com/libraries/recursos/src/icon-lit/marcas/tnt-sports-max-1.png" group-title="TNT SPORTS EN MAX (eventos)",DEP|  MAX 3
+http://23.153.217.158:8080/935917692tv/a4gqcz4/288913
+#EXTINF:-1 tvg-id="" tvg-name="CL | TNT Sports Premium HD (SOLO EVENTOS)" tvg-logo="" group-title="TNT SPORTS EN MAX (eventos)",CL | TNT Sports Premium HD (SOLO EVENTOS)
+http://23.153.217.158:8080/935917692tv/a4gqcz4/288914
+#EXTINF:-1 tvg-id="" tvg-name="PPV EVENTOS HD (ST)" tvg-logo="https://img.magnific.com/vector-premium/logotipo-ppv-letra-ppv-diseno-logotipo-carta-ppv-iniciales-logotipo-ppv-vinculado-circulo-monograma-mayusculas-tipografia-ppv-negocio-tecnologico-marca-inmobiliaria_229120-82137.jpg" group-title="TNT SPORTS EN MAX (eventos)",PPV EVENTOS HD (ST)
+http://23.153.217.158:8080/935917692tv/a4gqcz4/288915
+#EXTINF:-1 tvg-id="" tvg-name="DEP| ESTADIO TNT HD (Eventos)" tvg-logo="http://tv.streamid.tv:8080/images/274aa7e11f022687cdb065d9942a304b.png" group-title="TNT SPORTS EN MAX (eventos)",DEP| ESTADIO TNT HD (Eventos)
+http://23.153.217.158:8080/935917692tv/a4gqcz4/288916
+#EXTINF:-1 tvg-id="" tvg-name="PPV EVENTOS SD 2MB (ST)" tvg-logo="https://img.freepik.com/vector-premium/logotipo-ppv-letra-ppv-diseno-logotipo-carta-ppv-iniciales-logotipo-ppv-vinculado-circulo-monograma-mayusculas-tipografia-ppv-negocio-tecnologico-marca-inmobiliaria_229120-82137.jpg" group-title="TNT SPORTS EN MAX (eventos)",PPV EVENTOS SD 2MB (ST)
+http://23.153.217.158:8080/935917692tv/a4gqcz4/288917
 #EXTINF:-1 tvg-id="" tvg-name="XXX:SEXTREME_LA1" tvg-logo="https://i.postimg.cc/g20rGxF9/18.png" group-title="→ CANALES XXX ADULTOS ←",XXX:SEXTREME_LA1
 http://23.153.217.158:8080/935917692tv/a4gqcz4/14107
 #EXTINF:-1 tvg-id="" tvg-name="XXX:SEXTREME_LA2" tvg-logo="https://i.postimg.cc/g20rGxF9/18.png" group-title="→ CANALES XXX ADULTOS ←",XXX:SEXTREME_LA2
@@ -101587,6 +101605,66 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/224903.mkv
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/224904.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Un Refugio para el Amor S01 E165" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6XBkx9nu4pPumJZGXnH6SLimCEg.jpg" group-title="→ TELENOVELAS ←",Un Refugio para el Amor S01 E165
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/224905.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yC1pDIdxsi2dYiygGqGqSnFrFRw.jpg" group-title="→ TELENOVELAS ←",Valeria S01 E01
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288847.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3Jrg6L40hfb8j8iJ7UMrT4yTwAR.jpg" group-title="→ TELENOVELAS ←",Valeria S01 E02
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288848.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mtvu7rU3lGJhIXuoQkg3SiSjQvJ.jpg" group-title="→ TELENOVELAS ←",Valeria S01 E03
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288849.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yUVPWwiRLbS6FZygb2rzrQoEsmY.jpg" group-title="→ TELENOVELAS ←",Valeria S01 E04
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288850.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nVzwRPpK6e2LPeN1C65iA7HVHcs.jpg" group-title="→ TELENOVELAS ←",Valeria S01 E05
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288851.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jMVyDTbJ7up0d9D0TFACCA9UDiH.jpg" group-title="→ TELENOVELAS ←",Valeria S01 E06
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288852.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9brAlgdZnOWKaCUrJuUDY2oE2x2.jpg" group-title="→ TELENOVELAS ←",Valeria S01 E07
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288853.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lDA0Q9wk1X2udALpr8xeupZpOYP.jpg" group-title="→ TELENOVELAS ←",Valeria S01 E08
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288854.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wkQ8HppFVv83e2zqQsOJEuYBAMv.jpg" group-title="→ TELENOVELAS ←",Valeria S02 E01
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288855.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lefZez6aV7f0LXdjbgzOkxNPm8B.jpg" group-title="→ TELENOVELAS ←",Valeria S02 E02
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288856.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eukBTvWoIvbbSEwXbwTR2Y5hGRQ.jpg" group-title="→ TELENOVELAS ←",Valeria S02 E03
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288857.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3jLLeAW6aA9a2FaNTkrBOX2d0fz.jpg" group-title="→ TELENOVELAS ←",Valeria S02 E04
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288858.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lq39UOsyX6Jl7OxfEYbqaL5305d.jpg" group-title="→ TELENOVELAS ←",Valeria S02 E05
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288859.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iD6LWipuqpYEhnjrvfiOMbRw5GC.jpg" group-title="→ TELENOVELAS ←",Valeria S02 E06
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288860.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2gZbQrGELVCKMUsLrdLe8Hv7TOM.jpg" group-title="→ TELENOVELAS ←",Valeria S02 E07
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288861.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z1Y27A3t3XymTw0ThK86lSHG79e.jpg" group-title="→ TELENOVELAS ←",Valeria S02 E08
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288862.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nwjepGKcvuMzc931wKxCY3mBXe3.jpg" group-title="→ TELENOVELAS ←",Valeria S03 E01
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288863.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vCQ7f18aNuXqVzSvMAgMOLdYvNH.jpg" group-title="→ TELENOVELAS ←",Valeria S03 E02
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288864.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jW3yb9vVarhVavIYEzqtFSpihJw.jpg" group-title="→ TELENOVELAS ←",Valeria S03 E03
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288865.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tRPC3a2OFOvQIPkcdKksJTGQ0tg.jpg" group-title="→ TELENOVELAS ←",Valeria S03 E04
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288866.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vdBbpEYK9zXKFv0tWWfSWTuEhRy.jpg" group-title="→ TELENOVELAS ←",Valeria S03 E05
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288867.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5kABHVkY2IOQgxKEWgLFyWj0f32.jpg" group-title="→ TELENOVELAS ←",Valeria S03 E06
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288868.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iqvyvO2DuuOWSKIoHs6VjwDlgbe.jpg" group-title="→ TELENOVELAS ←",Valeria S03 E07
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288869.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5DcxA5Q1FtOqYX7YITBCCmJm0CI.jpg" group-title="→ TELENOVELAS ←",Valeria S03 E08
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288870.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S04 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7JAHCBv2KSuP2MGU8gNLmZWsDOs.jpg" group-title="→ TELENOVELAS ←",Valeria S04 E01
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288871.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ov7V9lfjJoZV0SHoAtzxjIzMLxP.jpg" group-title="→ TELENOVELAS ←",Valeria S04 E02
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288872.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S04 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qrdPtAD1bhfYArct8sIs2zWeWqe.jpg" group-title="→ TELENOVELAS ←",Valeria S04 E03
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288873.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S04 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f6i3SX8m6d5fgsfPjz4x5wUNWhw.jpg" group-title="→ TELENOVELAS ←",Valeria S04 E04
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288874.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S04 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tDLC7nAUGzm2nfAy2c3SpyDLHtn.jpg" group-title="→ TELENOVELAS ←",Valeria S04 E05
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288875.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Valeria S04 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7tHUyiGbnbL1TnTyiqIfCMSKg2l.jpg" group-title="→ TELENOVELAS ←",Valeria S04 E06
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288876.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Vencer el Desamor S01 E01" tvg-logo="https://image.tmdb.org/t/p/w300/yrrZVDMyr8tn84Pi395OzQWDWt.jpg" group-title="→ TELENOVELAS ←",Vencer el Desamor S01 E01
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/219965.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Vencer el Desamor S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/qhZPQm4mUlpmn4JJge0tzlyCnPL.jpg" group-title="→ TELENOVELAS ←",Vencer el Desamor S01 E02
@@ -129033,6 +129111,16 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/274860.mp4
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/274861.mp4
 #EXTINF:-1 tvg-id="" tvg-name="La hora del Diablo S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1xIfAX17E5RsOwoJjnuOMDpzGqG.jpg" group-title="→ SERIES MISTERIO ←",La hora del Diablo S02 E05
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/274862.mp4
+#EXTINF:-1 tvg-id="" tvg-name="La hora del Diablo S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qLyt8ZKKsyZH1Qanf4Xz2fy2IX7.jpg" group-title="→ SERIES MISTERIO ←",La hora del Diablo S03 E01
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288902.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La hora del Diablo S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b3DI9qfjOl5uU8fRWRMRXWNjT8R.jpg" group-title="→ SERIES MISTERIO ←",La hora del Diablo S03 E02
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288903.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La hora del Diablo S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aRHoJMeU5Y2DghXvIroXHrEZcHE.jpg" group-title="→ SERIES MISTERIO ←",La hora del Diablo S03 E03
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288904.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La hora del Diablo S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n3VEP7MaZjeSrxS3xZ4p6YG4obb.jpg" group-title="→ SERIES MISTERIO ←",La hora del Diablo S03 E04
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288905.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La hora del Diablo S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h6rgvDdEoq2QTH29z4NJRPWpDB4.jpg" group-title="→ SERIES MISTERIO ←",La hora del Diablo S03 E05
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288906.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Menem S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vQAfWpbme4JJzczx3Ys9DaENtby.jpg" group-title="→ SERIES DRAMA ←",Menem S01 E01
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/275002.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Menem S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vQAfWpbme4JJzczx3Ys9DaENtby.jpg" group-title="→ SERIES DRAMA ←",Menem S01 E02
@@ -136703,6 +136791,50 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288458.mkv
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288459.mkv
 #EXTINF:-1 tvg-id="" tvg-name="The Blacklist S08 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bAsJdlCU1p0v13uqcAtPti9ezyr.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S08 E22
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288460.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zVVSRCQVwO6i5zIjC4H0IXaps1i.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E01
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288880.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ucFmHrAWCSRbeKThTWseb7FwWlK.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E02
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288881.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6bbANNlkqEzQYeL9rKavBbRufql.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E03
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288882.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y05jyqskeSAlOrZFdaeSN6s35yd.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E04
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288883.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sQuSecXpZ5G54hHtxteSetOrMUS.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E05
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288884.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kqNkqsuOEwaamXqHmkMDOklRRZN.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E06
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288885.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ikMYJCwR1vhs0iBHLhKqXRjNRBd.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E07
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288886.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3jhdwwtwNhOdzMxwF7AOCfe0epD.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E08
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288887.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ubpz0k9bLMuUQ5kL0y4WQvqBZWt.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E09
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288888.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3E3HBzS8jIcuHPDSYc4WL69GgBs.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E10
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288889.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jihNmL3G1f2E1y6ftSpLnvH58QQ.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E11
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288890.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qgBJWiYV7AAqn9je1aUbuV6zTy4.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E12
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288891.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rmxHbrog0byIyNjOCmgCdFb75tv.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E13
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288892.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/16znLRZM0lUwmo0oNDSJPpHVybH.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E14
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288893.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9XUAAEY5g4QfTqLyqpsIXbxRpf0.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E15
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288894.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6QdCpUGpaaFXzuC9A6vsecvzUbj.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E16
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288895.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xqG8YDSU0ha0FSzswlL5DRFQ1ah.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E17
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288896.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tsyojH1vXnZiQP2SsR5ilFGdpbP.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E18
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288897.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/486EqraOr7mnT4bezUX88NKbQGL.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E19
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288898.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jQFSH4tbRi0As12E8scFBBFAfYm.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E20
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288899.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/laWrfyEid4inDtmIa6Vkh6VhWPG.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E21
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288900.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Ar2Bqm6bjS2jxbRLG5XOPtJXIYH.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E22
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288901.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Acaramelados S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/moSHYdtQL1yVmIfJ2ZwBenXzxsb.jpg" group-title="→ DORAMAS ←",Acaramelados S01 E01
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/285452.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Acaramelados S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fWSRDiaxtCuLjlsXAixDrF05c9A.jpg" group-title="→ DORAMAS ←",Acaramelados S01 E02
