@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Digger (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zxOFe9qlsVGFVE2yWCl5oPAoaUt.jpg" group-title="→ VOD ESTRENOS 2026 ←",Digger (2026)
+http://23.153.217.158:8080/movie/990203613tv/9760x0/288944.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Wildwood: El bosque salvaje (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3AxfnEViGaVspgifEag5au5bVJc.jpg" group-title="→ VOD ESTRENOS 2026 ←",Wildwood: El bosque salvaje (2026)
+http://23.153.217.158:8080/movie/990203613tv/9760x0/288945.mp4
+#EXTINF:-1 tvg-id="" tvg-name="La Dama y el Vagabundo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/69f1DVUiK8e9Y1GhShe5Wx33vSe.jpg" group-title="→ VOD DISNEY ←",La Dama y el Vagabundo
+http://23.153.217.158:8080/movie/990203613tv/9760x0/288943.mkv
 #EXTINF:-1 tvg-id="" tvg-name="40 Acres (2025)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7KyhCIgkhIt7gIbnN666KHKJQCP.jpg" group-title=" → VOD ESTRENOS 2025 ←",40 Acres (2025)
 http://23.153.217.158:8080/movie/990203613tv/9760x0/288877.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Ocultos por la Luna " tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/72QkW7JATak8PjeYNmfgr6yQeXt.jpg" group-title="→ VOD SUSPENSO ←",Ocultos por la Luna 
@@ -138937,21 +138943,47 @@ http://23.153.217.158:8080/series/990203613tv/9760x0/288833.mkv
 http://23.153.217.158:8080/series/990203613tv/9760x0/288834.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zezFjcxKjEU8TXUxzwBSER4rt4n.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E24
 http://23.153.217.158:8080/series/990203613tv/9760x0/288835.mkv
-#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y9AKXUGwFD6PVi4Q4UYcmqcLwHB.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E01
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/343FXKkcZpck0XfAlApIFecJKNg.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E01
+http://23.153.217.158:8080/series/990203613tv/9760x0/288940.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ertrQ0Z4VUza9bdt5LgaJ4NXeAB.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E02
+http://23.153.217.158:8080/series/990203613tv/9760x0/288941.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tUbaFsE5eCvO6nYOmONiZYPCdTb.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E03
+http://23.153.217.158:8080/series/990203613tv/9760x0/288942.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y9AKXUGwFD6PVi4Q4UYcmqcLwHB.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E04
 http://23.153.217.158:8080/series/990203613tv/9760x0/288925.mkv
-#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uYf6SQ4BoHVNAGjr36fETh5Z5aK.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E02
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uYf6SQ4BoHVNAGjr36fETh5Z5aK.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E05
 http://23.153.217.158:8080/series/990203613tv/9760x0/288926.mkv
-#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nKwH99Y7Z9ovM9yISZvx22wBCl1.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E03
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nKwH99Y7Z9ovM9yISZvx22wBCl1.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E06
 http://23.153.217.158:8080/series/990203613tv/9760x0/288927.mkv
-#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/283gXiAZR7RaI9hw0D4elwU9M7i.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E04
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/283gXiAZR7RaI9hw0D4elwU9M7i.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E07
 http://23.153.217.158:8080/series/990203613tv/9760x0/288928.mkv
-#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/db598oaghlgxBlkpvN090zE1Skf.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E05
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/db598oaghlgxBlkpvN090zE1Skf.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E08
 http://23.153.217.158:8080/series/990203613tv/9760x0/288929.mkv
-#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dGViq4ucWcUMl2Vu2X3zSgBFbrp.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E06
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dGViq4ucWcUMl2Vu2X3zSgBFbrp.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E09
 http://23.153.217.158:8080/series/990203613tv/9760x0/288930.mkv
-#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g0M8syr8wpnhxVPJd1IuqkqgOjr.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E07
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g0M8syr8wpnhxVPJd1IuqkqgOjr.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E10
 http://23.153.217.158:8080/series/990203613tv/9760x0/288931.mkv
-#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q5xiPT7gzEcH9b33nn9rzfvuh8f.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E08
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q5xiPT7gzEcH9b33nn9rzfvuh8f.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E11
 http://23.153.217.158:8080/series/990203613tv/9760x0/288932.mkv
-#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/90tqZDN3wQDVztIvoCVpbh8W9kY.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E09
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/90tqZDN3wQDVztIvoCVpbh8W9kY.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E12
 http://23.153.217.158:8080/series/990203613tv/9760x0/288933.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El asesinato de JonBenét Ramsey S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rjg34cA0VAx0VN8HSUBkaZnE47M.jpg" group-title="→ SERIES CRIMEN ←",El asesinato de JonBenét Ramsey S01 E01
+http://23.153.217.158:8080/series/990203613tv/9760x0/288934.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El asesinato de JonBenét Ramsey S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/it20tYN4Xl6XstWAxLP6lYG4vgV.jpg" group-title="→ SERIES CRIMEN ←",El asesinato de JonBenét Ramsey S01 E02
+http://23.153.217.158:8080/series/990203613tv/9760x0/288935.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El asesinato de JonBenét Ramsey S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4Sdk6Gb7Z2evNyFr0icVPcxttmp.jpg" group-title="→ SERIES CRIMEN ←",El asesinato de JonBenét Ramsey S01 E03
+http://23.153.217.158:8080/series/990203613tv/9760x0/288936.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El asesinato de JonBenét Ramsey S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/smtFEsAZOMAQPjkKndtyURETB9J.jpg" group-title="→ SERIES CRIMEN ←",El asesinato de JonBenét Ramsey S01 E04
+http://23.153.217.158:8080/series/990203613tv/9760x0/288937.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El asesinato de JonBenét Ramsey S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vTcrednoHMikLmT2zGhufL5VvXG.jpg" group-title="→ SERIES CRIMEN ←",El asesinato de JonBenét Ramsey S01 E05
+http://23.153.217.158:8080/series/990203613tv/9760x0/288938.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El asesinato de JonBenét Ramsey S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8lpc1BB0hgwzW3ylMMvoDvq7D6i.jpg" group-title="→ SERIES CRIMEN ←",El asesinato de JonBenét Ramsey S01 E06
+http://23.153.217.158:8080/series/990203613tv/9760x0/288939.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Gary medel:Corazon de pitbull S01 E01" tvg-logo="https://assets.tntsports.cl/__export/1794600626035/sites/cdfchile/img/2026/11/13/garymedel_na_latam_spa_ka_16x9_continuity_a_jpg.jpeg_742406227.jpeg" group-title="→ SERIES DOCUMENTALES ←",Gary medel:Corazon de pitbull S01 E01
+http://23.153.217.158:8080/series/990203613tv/9760x0/288946.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Gary medel:Corazon de pitbull S01 E02" tvg-logo="https://assets.tntsports.cl/__export/1794600626035/sites/cdfchile/img/2026/11/13/garymedel_na_latam_spa_ka_16x9_continuity_a_jpg.jpeg_742406227.jpeg" group-title="→ SERIES DOCUMENTALES ←",Gary medel:Corazon de pitbull S01 E02
+http://23.153.217.158:8080/series/990203613tv/9760x0/288947.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Gary medel:Corazon de pitbull S01 E03" tvg-logo="https://assets.tntsports.cl/__export/1794600626035/sites/cdfchile/img/2026/11/13/garymedel_na_latam_spa_ka_16x9_continuity_a_jpg.jpeg_742406227.jpeg" group-title="→ SERIES DOCUMENTALES ←",Gary medel:Corazon de pitbull S01 E03
+http://23.153.217.158:8080/series/990203613tv/9760x0/288948.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Gary medel:Corazon de pitbull S01 E04" tvg-logo="https://assets.tntsports.cl/__export/1794600626035/sites/cdfchile/img/2026/11/13/garymedel_na_latam_spa_ka_16x9_continuity_a_jpg.jpeg_742406227.jpeg" group-title="→ SERIES DOCUMENTALES ←",Gary medel:Corazon de pitbull S01 E04
+http://23.153.217.158:8080/series/990203613tv/9760x0/288949.mkv
