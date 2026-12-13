@@ -1,4 +1,20 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Secuestro en el aire 1971" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wNwN0F85lrOOpytOqLBRVk3lmkh.jpg" group-title="→ VOD ACCIÓN ←",Secuestro en el aire 1971
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288954.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Un mal día (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bzAtbMrSaZhCNzeAXAwJtUiOhhY.jpg" group-title="→ VOD ESTRENOS 2026 ←",Un mal día (2026)
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288953.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El Angel Guardián (2026) CAM SUB" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg" group-title="→ VOD CAM 2026 ←",El Angel Guardián (2026) CAM SUB
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288952.mp4
+#EXTINF:-1 tvg-id="" tvg-name="El criadero (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oq7U5ll7FG16WbVecLckJeE3FNG.jpg" group-title="→ VOD ESTRENOS 2026 ←",El criadero (2026)
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288951.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Agente cero (2025)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ApjRNj2X77z2xJ8chhyZWgXLoFu.jpg" group-title=" → VOD ESTRENOS 2025 ←",Agente cero (2025)
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288950.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Digger (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zxOFe9qlsVGFVE2yWCl5oPAoaUt.jpg" group-title="→ VOD ESTRENOS 2026 ←",Digger (2026)
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288944.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Wildwood: El bosque salvaje (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3AxfnEViGaVspgifEag5au5bVJc.jpg" group-title="→ VOD ESTRENOS 2026 ←",Wildwood: El bosque salvaje (2026)
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288945.mp4
+#EXTINF:-1 tvg-id="" tvg-name="La Dama y el Vagabundo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/69f1DVUiK8e9Y1GhShe5Wx33vSe.jpg" group-title="→ VOD DISNEY ←",La Dama y el Vagabundo
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288943.mkv
 #EXTINF:-1 tvg-id="" tvg-name="40 Acres (2025)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7KyhCIgkhIt7gIbnN666KHKJQCP.jpg" group-title=" → VOD ESTRENOS 2025 ←",40 Acres (2025)
 http://23.153.217.158:8080/movie/954011957tv/c9167f0/288877.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Ocultos por la Luna " tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/72QkW7JATak8PjeYNmfgr6yQeXt.jpg" group-title="→ VOD SUSPENSO ←",Ocultos por la Luna 
@@ -79949,6 +79965,10 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/288219.mkv
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288402.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Tulsa King S04 E06" tvg-logo="https://image.tmdb.org/t/p/w300/buQLdkJbt2DTUHiJ0qDRTbZkaIP.jpg" group-title="→ SERIES CRIMEN ←",Tulsa King S04 E06
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288513.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Tulsa King S04 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fr282E5kge3NaTvbg793Q84xs42.jpg" group-title="→ SERIES CRIMEN ←",Tulsa King S04 E07
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288918.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Tulsa King S04 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/omEMLOgkYqPtH0CRP7iwHpWdD3b.jpg" group-title="→ SERIES CRIMEN ←",Tulsa King S04 E08
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288919.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Vikingos S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7cuiE0fvDXnCyVbQ5EXHtIz2sAr.jpg" group-title="→ SERIES ACCIÓN ←",Vikingos S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/273881.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Vikingos S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5IN9TOLnqt9dpIC3h6xnmGNqZuz.jpg" group-title="→ SERIES ACCIÓN ←",Vikingos S01 E02
@@ -87531,6 +87551,8 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/288486.mkv
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288518.mkv
 #EXTINF:-1 tvg-id="" tvg-name="The Chosen S06 E05" tvg-logo="https://image.tmdb.org/t/p/w300/xr8RN8H59OZ7HB5hjVVoB9QvNSO.jpg" group-title="→ SERIES DRAMA ←",The Chosen S06 E05
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288789.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Chosen S06 E06" tvg-logo="https://image.tmdb.org/t/p/w300/mkue7UlwEpqwjB2LQytiPCM0uOR.jpg" group-title="→ SERIES DRAMA ←",The Chosen S06 E06
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288923.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Invisible S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5O80FUkR8q0igcJMHvvDWCLtFLC.jpg" group-title="→ SERIES CRIMEN ←",Invisible S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/55415.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Invisible S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oZVQ4DrybgaiiB5znk1d3Q9RsF7.jpg" group-title="→ SERIES CRIMEN ←",Invisible S01 E02
@@ -132467,6 +132489,8 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/288515.mkv
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288516.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Marshals: Una historia de Yellowstone S02 E08" tvg-logo="https://image.tmdb.org/t/p/w300/bQW85uXevrfYEmEzDuq6nf27aO1.jpg" group-title="→ SERIES DRAMA ←",Marshals: Una historia de Yellowstone S02 E08
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288749.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Marshals: Una historia de Yellowstone S02 E09" tvg-logo="https://image.tmdb.org/t/p/w300/wekofPa4yQwBd1G6UYzXkziItyT.jpg" group-title="→ SERIES DRAMA ←",Marshals: Una historia de Yellowstone S02 E09
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288921.mkv
 #EXTINF:-1 tvg-id="" tvg-name="The Madison S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jhexpLezkqu1BSemG8ZK3yXpUux.jpg" group-title="→ SERIES DRAMA ←",The Madison S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/280394.mkv
 #EXTINF:-1 tvg-id="" tvg-name="The Madison S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4hwfnPYxNm4GY3WbNa6U9oOJKFl.jpg" group-title="→ SERIES DRAMA ←",The Madison S01 E02
@@ -137505,6 +137529,8 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/288400.mkv
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288511.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Dragon Ball Super: Beerus S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/mtod3o0LMacYe8qUYYjWRsRN0Bl.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Dragon Ball Super: Beerus S01 E07
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288747.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dragon Ball Super: Beerus S01 E08" tvg-logo="https://image.tmdb.org/t/p/w300/yqSlqM9QLg0RgTCeZtaSRjTAfOs.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Dragon Ball Super: Beerus S01 E08
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288920.mkv
 #EXTINF:-1 tvg-id="" tvg-name="VisionQuest S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zNV1OOF71fzTYand5duFx3uaWlE.jpg" group-title="→ SERIES MARVEL ←",VisionQuest S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/286225.mkv
 #EXTINF:-1 tvg-id="" tvg-name="VisionQuest S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sPFlMWA0YzOfuwys7BumrOJP5HR.jpg" group-title="→ SERIES MARVEL ←",VisionQuest S01 E02
@@ -137941,6 +137967,8 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/288268.mkv
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288512.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Phony: La otra madre S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/5NQzMpGbULJZI1I6wY9GDNhUA2K.jpg" group-title="→ SERIES MISTERIO ←",Phony: La otra madre S01 E07
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288748.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Phony: La otra madre S01 E08" tvg-logo="https://image.tmdb.org/t/p/w300/vbzmYXAx5mKbilYA18njOVy6uE3.jpg" group-title="→ SERIES MISTERIO ←",Phony: La otra madre S01 E08
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288924.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Los Crímenes Del Cementerio De Animales - Una Historia De Terror S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bHU0DiZCLECD6YAlCeCOxkQIJhT.jpg" group-title="→ SERIES DOCUMENTALES ←",Los Crímenes Del Cementerio De Animales - Una Historia De Terror S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/287853.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Los Crímenes Del Cementerio De Animales - Una Historia De Terror S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tkSnVMwWPMM2WCPUkyMjo6ByyY2.jpg" group-title="→ SERIES DOCUMENTALES ←",Los Crímenes Del Cementerio De Animales - Una Historia De Terror S01 E02
@@ -138219,6 +138247,8 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/288404.mp4
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288517.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Nocturno S01 E06" tvg-logo="https://image.tmdb.org/t/p/w300/lu2M0MmgDxI9GK319Eq7bPQLhNx.jpg" group-title="→ SERIES CRIMEN ←",Nocturno S01 E06
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288750.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Nocturno S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/iTwS0NN0qAi9zwf6qN3rhdCa7KF.jpg" group-title="→ SERIES CRIMEN ←",Nocturno S01 E07
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288922.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Un reves inesperado S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y0ItvtlpBA2ni5E4uuUnljB4jxf.jpg" group-title="→ SERIES MISTERIO ←",Un reves inesperado S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288142.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Un reves inesperado S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/29c8d8oL1RqyXZ8zBpwWFbLQY6w.jpg" group-title="→ SERIES MISTERIO ←",Un reves inesperado S01 E02
@@ -138923,3 +138953,47 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/288833.mkv
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288834.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Mirame así, el camino de Noa S01 E24" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zezFjcxKjEU8TXUxzwBSER4rt4n.jpg" group-title="→ SERIES DRAMA ←",Mirame así, el camino de Noa S01 E24
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288835.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/343FXKkcZpck0XfAlApIFecJKNg.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E01
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288940.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ertrQ0Z4VUza9bdt5LgaJ4NXeAB.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E02
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288941.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tUbaFsE5eCvO6nYOmONiZYPCdTb.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E03
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288942.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y9AKXUGwFD6PVi4Q4UYcmqcLwHB.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E04
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288925.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uYf6SQ4BoHVNAGjr36fETh5Z5aK.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E05
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288926.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nKwH99Y7Z9ovM9yISZvx22wBCl1.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E06
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288927.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/283gXiAZR7RaI9hw0D4elwU9M7i.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E07
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288928.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/db598oaghlgxBlkpvN090zE1Skf.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E08
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288929.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dGViq4ucWcUMl2Vu2X3zSgBFbrp.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E09
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288930.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g0M8syr8wpnhxVPJd1IuqkqgOjr.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E10
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288931.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q5xiPT7gzEcH9b33nn9rzfvuh8f.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E11
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288932.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La mentira perfecta S01 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/90tqZDN3wQDVztIvoCVpbh8W9kY.jpg" group-title="→ SERIES CRIMEN ←",La mentira perfecta S01 E12
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288933.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El asesinato de JonBenét Ramsey S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rjg34cA0VAx0VN8HSUBkaZnE47M.jpg" group-title="→ SERIES CRIMEN ←",El asesinato de JonBenét Ramsey S01 E01
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288934.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El asesinato de JonBenét Ramsey S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/it20tYN4Xl6XstWAxLP6lYG4vgV.jpg" group-title="→ SERIES CRIMEN ←",El asesinato de JonBenét Ramsey S01 E02
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288935.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El asesinato de JonBenét Ramsey S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4Sdk6Gb7Z2evNyFr0icVPcxttmp.jpg" group-title="→ SERIES CRIMEN ←",El asesinato de JonBenét Ramsey S01 E03
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288936.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El asesinato de JonBenét Ramsey S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/smtFEsAZOMAQPjkKndtyURETB9J.jpg" group-title="→ SERIES CRIMEN ←",El asesinato de JonBenét Ramsey S01 E04
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288937.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El asesinato de JonBenét Ramsey S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vTcrednoHMikLmT2zGhufL5VvXG.jpg" group-title="→ SERIES CRIMEN ←",El asesinato de JonBenét Ramsey S01 E05
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288938.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El asesinato de JonBenét Ramsey S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8lpc1BB0hgwzW3ylMMvoDvq7D6i.jpg" group-title="→ SERIES CRIMEN ←",El asesinato de JonBenét Ramsey S01 E06
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288939.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Gary medel:Corazon de pitbull S01 E01" tvg-logo="https://assets.tntsports.cl/__export/1794600626035/sites/cdfchile/img/2026/11/13/garymedel_na_latam_spa_ka_16x9_continuity_a_jpg.jpeg_742406227.jpeg" group-title="→ SERIES DOCUMENTALES ←",Gary medel:Corazon de pitbull S01 E01
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288946.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Gary medel:Corazon de pitbull S01 E02" tvg-logo="https://assets.tntsports.cl/__export/1794600626035/sites/cdfchile/img/2026/11/13/garymedel_na_latam_spa_ka_16x9_continuity_a_jpg.jpeg_742406227.jpeg" group-title="→ SERIES DOCUMENTALES ←",Gary medel:Corazon de pitbull S01 E02
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288947.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Gary medel:Corazon de pitbull S01 E03" tvg-logo="https://assets.tntsports.cl/__export/1794600626035/sites/cdfchile/img/2026/11/13/garymedel_na_latam_spa_ka_16x9_continuity_a_jpg.jpeg_742406227.jpeg" group-title="→ SERIES DOCUMENTALES ←",Gary medel:Corazon de pitbull S01 E03
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288948.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Gary medel:Corazon de pitbull S01 E04" tvg-logo="https://assets.tntsports.cl/__export/1794600626035/sites/cdfchile/img/2026/11/13/garymedel_na_latam_spa_ka_16x9_continuity_a_jpg.jpeg_742406227.jpeg" group-title="→ SERIES DOCUMENTALES ←",Gary medel:Corazon de pitbull S01 E04
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288949.mkv
