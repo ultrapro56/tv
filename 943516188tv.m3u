@@ -1,4 +1,14 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Secuestro en el aire 1971" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wNwN0F85lrOOpytOqLBRVk3lmkh.jpg" group-title="→ VOD ACCIÓN ←",Secuestro en el aire 1971
+http://23.153.217.158:8080/movie/990203613tv/9760x0/288954.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Un mal día (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bzAtbMrSaZhCNzeAXAwJtUiOhhY.jpg" group-title="→ VOD ESTRENOS 2026 ←",Un mal día (2026)
+http://23.153.217.158:8080/movie/990203613tv/9760x0/288953.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El Angel Guardián (2026) CAM SUB" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg" group-title="→ VOD CAM 2026 ←",El Angel Guardián (2026) CAM SUB
+http://23.153.217.158:8080/movie/990203613tv/9760x0/288952.mp4
+#EXTINF:-1 tvg-id="" tvg-name="El criadero (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oq7U5ll7FG16WbVecLckJeE3FNG.jpg" group-title="→ VOD ESTRENOS 2026 ←",El criadero (2026)
+http://23.153.217.158:8080/movie/990203613tv/9760x0/288951.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Agente cero (2025)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ApjRNj2X77z2xJ8chhyZWgXLoFu.jpg" group-title=" → VOD ESTRENOS 2025 ←",Agente cero (2025)
+http://23.153.217.158:8080/movie/990203613tv/9760x0/288950.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Digger (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zxOFe9qlsVGFVE2yWCl5oPAoaUt.jpg" group-title="→ VOD ESTRENOS 2026 ←",Digger (2026)
 http://23.153.217.158:8080/movie/990203613tv/9760x0/288944.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Wildwood: El bosque salvaje (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3AxfnEViGaVspgifEag5au5bVJc.jpg" group-title="→ VOD ESTRENOS 2026 ←",Wildwood: El bosque salvaje (2026)
