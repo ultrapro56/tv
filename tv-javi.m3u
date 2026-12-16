@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Poseido (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/koUQCjkTUAS29V9jBUrOeaUBy1U.jpg" group-title="→ VOD ESTRENOS 2026 ←",Poseido (2026)
+http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/288960.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hechizo de amor: La magia continúa (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eNdtnb2Ga4H9fl4hEGhOLrgdKqq.jpg" group-title="→ VOD ESTRENOS 2026 ←",Hechizo de amor: La magia continúa (2026)
+http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/288959.mkv
+#EXTINF:-1 tvg-id="" tvg-name="En nombre de otro (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jDvblc6nOYnOY21gOADJwxMJMgj.jpg" group-title="→ VOD ESTRENOS 2026 ←",En nombre de otro (2026)
+http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/288958.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Secuestro en el aire 1971" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wNwN0F85lrOOpytOqLBRVk3lmkh.jpg" group-title="→ VOD ACCIÓN ←",Secuestro en el aire 1971
 http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/288954.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Un mal día (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bzAtbMrSaZhCNzeAXAwJtUiOhhY.jpg" group-title="→ VOD ESTRENOS 2026 ←",Un mal día (2026)
@@ -35847,6 +35853,8 @@ http://23.153.217.158:8080/935917692tv/a4gqcz4/288915
 http://23.153.217.158:8080/935917692tv/a4gqcz4/288916
 #EXTINF:-1 tvg-id="" tvg-name="PPV EVENTOS SD 2MB (ST)" tvg-logo="https://img.freepik.com/vector-premium/logotipo-ppv-letra-ppv-diseno-logotipo-carta-ppv-iniciales-logotipo-ppv-vinculado-circulo-monograma-mayusculas-tipografia-ppv-negocio-tecnologico-marca-inmobiliaria_229120-82137.jpg" group-title="TNT SPORTS EN MAX (eventos)",PPV EVENTOS SD 2MB (ST)
 http://23.153.217.158:8080/935917692tv/a4gqcz4/288917
+#EXTINF:-1 tvg-id="" tvg-name="CL: GRAN HERMANO" tvg-logo="https://pbs.twimg.com/profile_images/1730798071116677120/VlCvcUrw_400x400.jpg" group-title="→ CHILE ←",CL: GRAN HERMANO
+http://23.153.217.158:8080/935917692tv/a4gqcz4/288961
 #EXTINF:-1 tvg-id="" tvg-name="XXX:SEXTREME_LA1" tvg-logo="https://i.postimg.cc/g20rGxF9/18.png" group-title="→ CANALES XXX ADULTOS ←",XXX:SEXTREME_LA1
 http://23.153.217.158:8080/935917692tv/a4gqcz4/14107
 #EXTINF:-1 tvg-id="" tvg-name="XXX:SEXTREME_LA2" tvg-logo="https://i.postimg.cc/g20rGxF9/18.png" group-title="→ CANALES XXX ADULTOS ←",XXX:SEXTREME_LA2
@@ -79969,6 +79977,8 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288513.mkv
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288918.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Tulsa King S04 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/omEMLOgkYqPtH0CRP7iwHpWdD3b.jpg" group-title="→ SERIES CRIMEN ←",Tulsa King S04 E08
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288919.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Tulsa King S04 E09" tvg-logo="https://image.tmdb.org/t/p/w300/nLaYJU972p8eiIOAk91b3uZaiCY.jpg" group-title="→ SERIES CRIMEN ←",Tulsa King S04 E09
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288955.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Vikingos S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7cuiE0fvDXnCyVbQ5EXHtIz2sAr.jpg" group-title="→ SERIES ACCIÓN ←",Vikingos S01 E01
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/273881.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Vikingos S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5IN9TOLnqt9dpIC3h6xnmGNqZuz.jpg" group-title="→ SERIES ACCIÓN ←",Vikingos S01 E02
@@ -137531,6 +137541,8 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288511.mkv
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288747.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Dragon Ball Super: Beerus S01 E08" tvg-logo="https://image.tmdb.org/t/p/w300/yqSlqM9QLg0RgTCeZtaSRjTAfOs.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Dragon Ball Super: Beerus S01 E08
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288920.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dragon Ball Super: Beerus S01 E09" tvg-logo="https://image.tmdb.org/t/p/w300/awTZtf7TA8ByKT5EjnkgTqY3Sa4.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Dragon Ball Super: Beerus S01 E09
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288956.mkv
 #EXTINF:-1 tvg-id="" tvg-name="VisionQuest S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zNV1OOF71fzTYand5duFx3uaWlE.jpg" group-title="→ SERIES MARVEL ←",VisionQuest S01 E01
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/286225.mkv
 #EXTINF:-1 tvg-id="" tvg-name="VisionQuest S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sPFlMWA0YzOfuwys7BumrOJP5HR.jpg" group-title="→ SERIES MARVEL ←",VisionQuest S01 E02
@@ -138249,6 +138261,8 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288517.mp4
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288750.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Nocturno S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/iTwS0NN0qAi9zwf6qN3rhdCa7KF.jpg" group-title="→ SERIES CRIMEN ←",Nocturno S01 E07
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288922.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Nocturno S01 E08" tvg-logo="https://image.tmdb.org/t/p/w300/yuC2Nbpy6GcjgKQt2UsCHStyeB4.jpg" group-title="→ SERIES CRIMEN ←",Nocturno S01 E08
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288957.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Un reves inesperado S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y0ItvtlpBA2ni5E4uuUnljB4jxf.jpg" group-title="→ SERIES MISTERIO ←",Un reves inesperado S01 E01
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288142.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Un reves inesperado S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/29c8d8oL1RqyXZ8zBpwWFbLQY6w.jpg" group-title="→ SERIES MISTERIO ←",Un reves inesperado S01 E02
