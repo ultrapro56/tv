@@ -1,4 +1,14 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Avengers: Doomsday (2026) CAM" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7WU8xhLhiCYuRB2VcBnUMvo6kST.jpg" group-title="→ VOD CAM 2026 ←",Avengers: Doomsday (2026) CAM
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288982.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Puente en llamas" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3u0QqNBpahnAe7UsgVEqVbsA3ta.jpg" group-title="→ VOD ACCIÓN ←",Puente en llamas
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288981.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Poseido (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/koUQCjkTUAS29V9jBUrOeaUBy1U.jpg" group-title="→ VOD ESTRENOS 2026 ←",Poseido (2026)
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288960.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hechizo de amor: La magia continúa (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eNdtnb2Ga4H9fl4hEGhOLrgdKqq.jpg" group-title="→ VOD ESTRENOS 2026 ←",Hechizo de amor: La magia continúa (2026)
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288959.mkv
+#EXTINF:-1 tvg-id="" tvg-name="En nombre de otro (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jDvblc6nOYnOY21gOADJwxMJMgj.jpg" group-title="→ VOD ESTRENOS 2026 ←",En nombre de otro (2026)
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/288958.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Secuestro en el aire 1971" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wNwN0F85lrOOpytOqLBRVk3lmkh.jpg" group-title="→ VOD ACCIÓN ←",Secuestro en el aire 1971
 http://23.153.217.158:8080/movie/954011957tv/c9167f0/288954.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Un mal día (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bzAtbMrSaZhCNzeAXAwJtUiOhhY.jpg" group-title="→ VOD ESTRENOS 2026 ←",Un mal día (2026)
@@ -35847,6 +35857,8 @@ http://23.153.217.158:8080/954011957tv/c9167f0/288915
 http://23.153.217.158:8080/954011957tv/c9167f0/288916
 #EXTINF:-1 tvg-id="" tvg-name="PPV EVENTOS SD 2MB (ST)" tvg-logo="https://img.freepik.com/vector-premium/logotipo-ppv-letra-ppv-diseno-logotipo-carta-ppv-iniciales-logotipo-ppv-vinculado-circulo-monograma-mayusculas-tipografia-ppv-negocio-tecnologico-marca-inmobiliaria_229120-82137.jpg" group-title="TNT SPORTS EN MAX (eventos)",PPV EVENTOS SD 2MB (ST)
 http://23.153.217.158:8080/954011957tv/c9167f0/288917
+#EXTINF:-1 tvg-id="" tvg-name="CL: GRAN HERMANO" tvg-logo="https://pbs.twimg.com/profile_images/1730798071116677120/VlCvcUrw_400x400.jpg" group-title="→ CHILE ←",CL: GRAN HERMANO
+http://23.153.217.158:8080/954011957tv/c9167f0/288961
 #EXTINF:-1 tvg-id="" tvg-name="XXX:SEXTREME_LA1" tvg-logo="https://i.postimg.cc/g20rGxF9/18.png" group-title="→ CANALES XXX ADULTOS ←",XXX:SEXTREME_LA1
 http://23.153.217.158:8080/954011957tv/c9167f0/14107
 #EXTINF:-1 tvg-id="" tvg-name="XXX:SEXTREME_LA2" tvg-logo="https://i.postimg.cc/g20rGxF9/18.png" group-title="→ CANALES XXX ADULTOS ←",XXX:SEXTREME_LA2
@@ -79969,6 +79981,8 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/288513.mkv
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288918.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Tulsa King S04 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/omEMLOgkYqPtH0CRP7iwHpWdD3b.jpg" group-title="→ SERIES CRIMEN ←",Tulsa King S04 E08
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288919.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Tulsa King S04 E09" tvg-logo="https://image.tmdb.org/t/p/w300/nLaYJU972p8eiIOAk91b3uZaiCY.jpg" group-title="→ SERIES CRIMEN ←",Tulsa King S04 E09
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288955.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Vikingos S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7cuiE0fvDXnCyVbQ5EXHtIz2sAr.jpg" group-title="→ SERIES ACCIÓN ←",Vikingos S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/273881.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Vikingos S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5IN9TOLnqt9dpIC3h6xnmGNqZuz.jpg" group-title="→ SERIES ACCIÓN ←",Vikingos S01 E02
@@ -125009,6 +125023,12 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/280002.mp4
 http://23.153.217.158:8080/series/954011957tv/c9167f0/280049.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Beast Games S02 E10" tvg-logo="https://image.tmdb.org/t/p/w300/feyj8edd04hL3LEl6gDiWDT1rAT.jpg" group-title="→ SERIES REALLITY ←",Beast Games S02 E10
 http://23.153.217.158:8080/series/954011957tv/c9167f0/280191.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Beast Games S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kqpucqKrs1ZQ8noBZwTyXmiC6FU.jpg" group-title="→ SERIES REALLITY ←",Beast Games S03 E01
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288962.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Beast Games S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eKxNCalW0DyCWvUczg6fI3xgZHC.jpg" group-title="→ SERIES REALLITY ←",Beast Games S03 E02
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288963.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Beast Games S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4fJ3z1c2EU5ffc1IAbnl0mFyu4l.jpg" group-title="→ SERIES REALLITY ←",Beast Games S03 E03
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288964.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Dexter: Pecado Original S01 E01" tvg-logo="https://image.tmdb.org/t/p/w300/nGZOvkHqBC5stXrIfuXdwDsVhHg.jpg" group-title="→ SERIES CRIMEN ←",Dexter: Pecado Original S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/268172.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Dexter: Pecado Original S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/7sJQZ2IP1mDTF4CB2HRKJbHrUTW.jpg" group-title="→ SERIES CRIMEN ←",Dexter: Pecado Original S01 E02
@@ -137531,6 +137551,8 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/288511.mkv
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288747.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Dragon Ball Super: Beerus S01 E08" tvg-logo="https://image.tmdb.org/t/p/w300/yqSlqM9QLg0RgTCeZtaSRjTAfOs.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Dragon Ball Super: Beerus S01 E08
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288920.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dragon Ball Super: Beerus S01 E09" tvg-logo="https://image.tmdb.org/t/p/w300/awTZtf7TA8ByKT5EjnkgTqY3Sa4.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Dragon Ball Super: Beerus S01 E09
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288956.mkv
 #EXTINF:-1 tvg-id="" tvg-name="VisionQuest S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zNV1OOF71fzTYand5duFx3uaWlE.jpg" group-title="→ SERIES MARVEL ←",VisionQuest S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/286225.mkv
 #EXTINF:-1 tvg-id="" tvg-name="VisionQuest S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sPFlMWA0YzOfuwys7BumrOJP5HR.jpg" group-title="→ SERIES MARVEL ←",VisionQuest S01 E02
@@ -138249,6 +138271,8 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/288517.mp4
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288750.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Nocturno S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/iTwS0NN0qAi9zwf6qN3rhdCa7KF.jpg" group-title="→ SERIES CRIMEN ←",Nocturno S01 E07
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288922.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Nocturno S01 E08" tvg-logo="https://image.tmdb.org/t/p/w300/yuC2Nbpy6GcjgKQt2UsCHStyeB4.jpg" group-title="→ SERIES CRIMEN ←",Nocturno S01 E08
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288957.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Un reves inesperado S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y0ItvtlpBA2ni5E4uuUnljB4jxf.jpg" group-title="→ SERIES MISTERIO ←",Un reves inesperado S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288142.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Un reves inesperado S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/29c8d8oL1RqyXZ8zBpwWFbLQY6w.jpg" group-title="→ SERIES MISTERIO ←",Un reves inesperado S01 E02
@@ -138997,3 +139021,35 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/288947.mkv
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288948.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Gary medel:Corazon de pitbull S01 E04" tvg-logo="https://assets.tntsports.cl/__export/1794600626035/sites/cdfchile/img/2026/11/13/garymedel_na_latam_spa_ka_16x9_continuity_a_jpg.jpeg_742406227.jpeg" group-title="→ SERIES DOCUMENTALES ←",Gary medel:Corazon de pitbull S01 E04
 http://23.153.217.158:8080/series/954011957tv/c9167f0/288949.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1hk530lm0hGK2Rcq5byyhcYpneH.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S01 E01
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288965.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mHAgYtfgpIhleENgK8rmLVqYf78.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S01 E02
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288966.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/epKF2bGAwRTqBurTwORG4dIHTkE.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S01 E03
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288967.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bCypLCpuCUc74UQzasmcjs7XUze.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S01 E04
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288968.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ixAL4FR0CSkgJvJiwFZjWHVzhlB.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S01 E05
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288969.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aZjismOZtSYGPWAnPeXPrrlTChh.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S01 E06
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288970.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vShumXtxMoyjcJbaPXkeNQ5PmDj.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S01 E07
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288971.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vRhL2p6Ac7qvVyXZz967bBqB0p6.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S01 E08
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288972.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8qNlSvr4jWr1JeM8oJnbk8Ke866.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S02 E01
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288973.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nZks2gUMq633SYxGNB8ySChb617.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S02 E02
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288974.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1SNTAlUJu0Wd1BnpRNbvp5TTZUH.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S02 E03
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288975.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qSSquXBYe6LoV1hHPxP4DZzcZz6.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S02 E04
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288976.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v0GDavWxyoCER24eLQNOATo1Wcw.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S02 E05
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288977.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dBowBmyi5dsmvdBdENLyjPVZkBT.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S02 E06
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288978.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fV9dwN7x7fgaKaA4UEcrGcx1fHo.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S02 E07
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288979.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Negocio letal S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iLBCClEwhYK3q3Z0bCDW1HbmUmT.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S02 E08
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288980.mkv
