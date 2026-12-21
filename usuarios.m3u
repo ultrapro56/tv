@@ -1,28 +1,31 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="JorgeGalindo-950597150tv" tvg-name="JorgeGalindo-950597150tv 21/10/2026  CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",JorgeGalindo-950597150tv 21/10/2026• CANAL 13 (HD) »3«
-http://23.153.217.158:8080/950597150tv/6n6tbde/49
-
-#EXTINF:-1 tvg-id="JorgeGalindo-956308869tv" tvg-name="JorgeGalindo-956308869tv 21/10/2026  CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",JorgeGalindo-956308869tv 21/10/2026• CANAL 13 (HD) »3«
+#EXTINF:-1 tvg-id="JorgeGalindo-956308869tv" tvg-name="JorgeGalindo-956308869tv 23/02/2027  CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",JorgeGalindo-956308869tv 23/02/2027• CANAL 13 (HD) »3«
 http://23.153.217.158:8080/956308869tv/rki0ls3/49
 
-#EXTINF:-1 tvg-id="JorgeGalindo-957304335tv" tvg-name="JorgeGalindo-957304335tv 21/09/2026  CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",JorgeGalindo-957304335tv 21/09/2026• CANAL 13 (HD) »3«
+#EXTINF:-1 tvg-id="JorgeGalindo-957304335tv" tvg-name="JorgeGalindo-957304335tv 21/12/2026  CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",JorgeGalindo-957304335tv 21/12/2026• CANAL 13 (HD) »3«
 http://23.153.217.158:8080/957304335tv/bg3l1tb/49
 
-#EXTINF:-1 tvg-id="943516188tv-Ricardo" tvg-name="943516188tv-Ricardo 10/12/2026• CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",943516188tv-Ricardo 10/12/2026• CANAL 13 (HD) »3«
+#EXTINF:-1 tvg-id="JorgeGalindo-950597150tv" tvg-name="JorgeGalindo-950597150tv 16/09/2027  CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",JorgeGalindo-950597150tv 16/09/2027• CANAL 13 (HD) »3«
+http://23.153.217.158:8080/950597150tv/6n6tbde/49
+
+#EXTINF:-1 tvg-id="943516188tv-Ricardo" tvg-name="943516188tv-Ricardo 10/06/2027 • CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",943516188tv-Ricardo 10/06/2027 • CANAL 13 (HD) »3«
 http://23.153.217.158:8080/957767437tv/dh34sq9/49
 
-#EXTINF:-1 tvg-id="COLTV" tvg-name="COLTV 12Oct/26• CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",COLTV 12Oct/26• CANAL 13 (HD) »3«
+#EXTINF:-1 tvg-id="92403589tv-Jaime" tvg-name="92403589tv-Jaime 01/06/2027• CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",92403589tv-Jaime 01/06/2027• CANAL 13 (HD) »3«
+http://23.153.217.158:8080/961367895tv/60fzt33c/49
+
+#EXTINF:-1 tvg-id="COLTV" tvg-name="COLTV 27/10/2027• CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",COLTV 27/10/2027• CANAL 13 (HD) »3«
+http://23.153.217.158:8080/963563633tv1/g74ipxswj/49
+
+#EXTINF:-1 tvg-id="TV-POCHO" tvg-name="TV-POCHO 10/08/2027 • CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",TV-POCHO 10/08/2027 • CANAL 13 (HD) »3«
 http://23.153.217.158:8080/954011957tv/c9167f0/49
 
-#EXTINF:-1 tvg-id="TV-POCHO" tvg-name="TV-POCHO 21Oct/26  • CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",TV-POCHO 21Oct/26• CANAL 13 (HD) »3«
-http://23.153.217.158:8080/954011957tv/c9167f0/49
-
-#EXTINF:-1 tvg-id="TV-JAVI" tvg-name="TV-JAVI 02Jul/26• CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",TV-JAVI 02Jul/26• CANAL 13 (HD) »3«
+#EXTINF:-1 tvg-id="TV-JAVI" tvg-name="TV-JAVI 02/01/2027• CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",TV-JAVI 02/01/2027• CANAL 13 (HD) »3«
 http://23.153.217.158:8080/935917692tv/a4gqcz4/49
 
-#EXTINF:-1 tvg-id="TV-LEO" tvg-name="TV-LEO 22May/27• CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",TV-LEO 22May/27• CANAL 13 (HD) »3«
-http://23.153.217.158:8080/954011957tv/c9167f0/49
+#EXTINF:-1 tvg-id="TV-LEO" tvg-name="TV-LEO 27/10/2027 • CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",TV-LEO 27/10/2027 • CANAL 13 (HD) »3«
+http://23.153.217.158:8080/963563633tv1/g74ipxswj/49
 
 #EXTINF:-1 tvg-id="tvduff" tvg-name="tvduff 24Abr/27• CANAL 13 (HD) »3«" tvg-logo="https://i.postimg.cc/TYDT0bsh/Emblema-del-Canal-13-Chile.png" group-title="usuarios",tvduff 24Abr/27• CANAL 13 (HD) »3«
 http://23.153.217.158:8080/977899335tv/l8q53zg/49
