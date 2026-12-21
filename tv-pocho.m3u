@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Ray Gunn (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg" group-title="→ VOD ESTRENOS 2026 ←",Ray Gunn (2026)
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/289024.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El camino del pequeño guerrero (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/90ZboGgICWBdAojHVXyVuMypeko.jpg" group-title="→ VOD ESTRENOS 2026 ←",El camino del pequeño guerrero (2026)
+http://23.153.217.158:8080/movie/954011957tv/c9167f0/289023.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Duna: Parte tres (2026) CAM" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qvbjgZjq4DPNHX2LGaXO6wGrchm.jpg" group-title="→ VOD CAM 2026 ←",Duna: Parte tres (2026) CAM
 http://23.153.217.158:8080/movie/954011957tv/c9167f0/288994.mp4
 #EXTINF:-1 tvg-id="" tvg-name="The Chosen: The Three Kings (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg" group-title="→ VOD ESTRENOS 2026 ←",The Chosen: The Three Kings (2026)
@@ -35863,10 +35867,7 @@ http://23.153.217.158:8080/954011957tv/c9167f0/288916
 http://23.153.217.158:8080/954011957tv/c9167f0/288917
 #EXTINF:-1 tvg-id="" tvg-name="CL: GRAN HERMANO" tvg-logo="https://pbs.twimg.com/profile_images/1730798071116677120/VlCvcUrw_400x400.jpg" group-title="→ CHILE ←",CL: GRAN HERMANO
 http://23.153.217.158:8080/954011957tv/c9167f0/288961
-#EXTINF:-1 tvg-id="" tvg-name="Estimados Clientes nuestro Whatsapp fue bloqueado favor escribirnos al +56974399624" tvg-logo="" group-title="AVISO   CLIENTES CANAL PRO , A PARTIR DE AHORA ATENDEREMOS POR ESTE NUMERO +56974399624",Estimados Clientes nuestro Whatsapp fue bloqueado favor escribirnos al +56974399624
-http://23.153.217.158:8080/954011957tv/c9167f0/288983
-#EXTINF:-1 tvg-id="" tvg-name="NOS BLOQUEARON EL WHATSAPP, FAVOR COMUNARSE AL +56974399624" tvg-logo="" group-title="AVISO   CLIENTES CANAL PRO , A PARTIR DE AHORA ATENDEREMOS POR ESTE NUMERO +56974399624",NOS BLOQUEARON EL WHATSAPP, FAVOR COMUNARSE AL +56974399624
-http://23.153.217.158:8080/movie/954011957tv/c9167f0/288984.mkv
+
 #EXTINF:-1 tvg-id="" tvg-name="Como la vida misma / Mega S01 E01" tvg-logo="http://tv.streamid.tv:8080/images/68a940228b776cfdea6f66df17fe7d67.jpg" group-title="→ TELENOVELAS ←",Como la vida misma / Mega S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/1199.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Como la vida misma / Mega S01 E02" tvg-logo="http://tv.streamid.tv:8080/images/68a940228b776cfdea6f66df17fe7d67.jpg" group-title="→ TELENOVELAS ←",Como la vida misma / Mega S01 E02
@@ -62791,6 +62792,32 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/280549.mkv
 http://23.153.217.158:8080/series/954011957tv/c9167f0/280550.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Hannibal S02 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tjHLN4e9jEPC3iwjZnLefSQd0hk.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S02 E13
 http://23.153.217.158:8080/series/954011957tv/c9167f0/280551.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ebVGlE5oI4hSG7p1kr3rJXzjqKn.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E01
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289010.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ejL9pnzmpWLlqP0zLdIP1DNVUhU.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E02
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289011.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nAnwb7XHp8GRtyotElBJbYBrufN.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E03
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289012.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/29fVCq9cTwRRnvEC43gKXdCdiNf.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E04
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289013.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a30Y5Np6m7N4GRhfzi85UwWVWc2.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E05
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289014.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ntjIZ1JW7ZzMLpWqrXwAb0aJLP.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E06
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289015.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rmwzMLn00BxhE6aU039ajjRGOFE.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E07
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289016.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tKni6yy4Apmocz03ydS1mnaU9GD.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E08
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289017.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mVUqkB0ndeS6YssdOQz5v8oS5J0.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E09
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289018.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gMYUwRNII2mPe97BjlrA5Sx4qMm.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E10
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289019.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ElfdLFOhw8bQAYQnnQ887QDpjS.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E11
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289020.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8z72XvGtPBpM3hIcN60DRwq4F60.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E12
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289021.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Hannibal S03 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/X4WND6NGPSWkUc7RoFBow0JgJg.jpg" group-title="→ SERIES TERROR-THRILLER-SUSPENSO ←",Hannibal S03 E13
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289022.mp4
 #EXTINF:-1 tvg-id="" tvg-name="The Mandalorian S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gz1hIpFhZB8tjsdYQQt9MGgPhI.jpg" group-title="→ SERIES STAR WARS ←",The Mandalorian S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/281515.mkv
 #EXTINF:-1 tvg-id="" tvg-name="The Mandalorian S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b8y9qAq2ZdU27Ua1lJxyNQbmzQE.jpg" group-title="→ SERIES STAR WARS ←",The Mandalorian S01 E02
@@ -137271,6 +137298,36 @@ http://23.153.217.158:8080/series/954011957tv/c9167f0/287726.mkv
 http://23.153.217.158:8080/series/954011957tv/c9167f0/287727.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S02 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wbIhF0X3RU80065vnORqOo0G5pj.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S02 E15
 http://23.153.217.158:8080/series/954011957tv/c9167f0/287728.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zl8zs6QkWlXIbMKU9Y12iKqAOf9.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E01
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288995.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jT5WuL2amWkQ8kBqFlVKo2weisz.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E02
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288996.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/phiy9ECpM523HrmIbMc5zSZBMZf.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E03
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288997.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4Nf0937UNjjwrgv7XeXhqypaW3n.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E04
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288998.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fHdTzN875Z6ZMpLj5bcHuiW1pFl.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E05
+http://23.153.217.158:8080/series/954011957tv/c9167f0/288999.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4zx0Yw2d78W2Kg4Ow0muPnNPx0.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E06
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289000.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zDe6WVPDCe9t23Z9vg9inciMAWy.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E07
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289001.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qFqriffXoIO20KzeY1DBC2LhcJw.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E08
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289002.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jvcObV4PS5ijYqIRmwVzAJElaft.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E09
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289003.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sFRwwetOEWf9gPMcqhARPoehrJ.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E10
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289004.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iebEt8j1seGW11Hj47A4z1TA1Cl.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E11
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289005.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3KXRA0Djbm8cSkP3NCaIaJCW52N.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E12
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289006.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zwGrVc9QsUy43RAiLwEbujAecsz.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E13
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289007.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lmOgVJ6lrlDsC3t0wlojMMDEWES.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E14
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289008.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/37en6pF9wVcj3QQ57QriVfQy3Kn.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E15
+http://23.153.217.158:8080/series/954011957tv/c9167f0/289009.mkv
 #EXTINF:-1 tvg-id="" tvg-name="La herencia de Hope Hill S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5SgZGIhyoBfcZbzPonQWxqsdCXK.jpg" group-title="→ SERIES MISTERIO ←",La herencia de Hope Hill S01 E01
 http://23.153.217.158:8080/series/954011957tv/c9167f0/287746.mkv
 #EXTINF:-1 tvg-id="" tvg-name="La herencia de Hope Hill S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lM4opl31scPwX6DaN87kDXMQvCN.jpg" group-title="→ SERIES MISTERIO ←",La herencia de Hope Hill S01 E02
