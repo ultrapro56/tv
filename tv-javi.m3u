@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Los puentes de Madison" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xjGrjvD94HvANtEurCXDxGkc0Gj.jpg" group-title="→ VOD DRAMA ←",Los puentes de Madison
+http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/289081.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Harry, el sucio (1971)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gJ3VDY75PGksnba8aTOueb5Gtm4.jpg" group-title="→ VOD CLÁSICAS ←",Harry, el sucio (1971)
+http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/289082.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La Mula" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jB0BAnfOPB9rOi612UsH0DvBXk0.jpg" group-title="→ VOD CRIMEN ←",La Mula
+http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/289083.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Return to Santa (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iHqFOrzNNQhSidf1hd1j31sMvJc.jpg" group-title="→ VOD NAVIDAD ←",Return to Santa (2026)
+http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/289084.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Ray Gunn (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg" group-title="→ VOD ESTRENOS 2026 ←",Ray Gunn (2026)
 http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/289024.mkv
 #EXTINF:-1 tvg-id="" tvg-name="El camino del pequeño guerrero (2026)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/90ZboGgICWBdAojHVXyVuMypeko.jpg" group-title="→ VOD ESTRENOS 2026 ←",El camino del pequeño guerrero (2026)
@@ -12703,8 +12711,6 @@ http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/3977.mkv
 http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/3978.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Perdidos en el espacio (1998)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t9geDjIfFV3BvTPsaAhsrzgIKSM.jpg" group-title="→ VOD AVENTURAS ←",Perdidos en el espacio (1998)
 http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/3979.mkv
-#EXTINF:-1 tvg-id="" tvg-name="Los viajes de Gulliver (2010)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qty5QXxTyXWI4Rmn9m9348c8HSz.jpg" group-title="→ VOD AVENTURAS ←",Los viajes de Gulliver (2010)
-http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/3980.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Lupin III: El primero (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b4evt7gZoCZBl0VlQXhFVOYVDqd.jpg" group-title="→ VOD AVENTURAS ←",Lupin III: El primero (2019)
 http://23.153.217.158:8080/movie/935917692tv/a4gqcz4/3981.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Lusers (2015)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rUvqrAQ1HS8AuUA7VEg6R4yRhR0.jpg" group-title="→ VOD AVENTURAS ←",Lusers (2015)
@@ -79315,6 +79321,8 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288918.mkv
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288919.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Tulsa King S04 E09" tvg-logo="https://image.tmdb.org/t/p/w300/nLaYJU972p8eiIOAk91b3uZaiCY.jpg" group-title="→ SERIES CRIMEN ←",Tulsa King S04 E09
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288955.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Tulsa King S04 E10" tvg-logo="https://image.tmdb.org/t/p/w300/2BkcI55ujOHrN9vZmZhebHfIp9W.jpg" group-title="→ SERIES CRIMEN ←",Tulsa King S04 E10
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289055.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Vikingos S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7cuiE0fvDXnCyVbQ5EXHtIz2sAr.jpg" group-title="→ SERIES ACCIÓN ←",Vikingos S01 E01
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/273881.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Vikingos S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5IN9TOLnqt9dpIC3h6xnmGNqZuz.jpg" group-title="→ SERIES ACCIÓN ←",Vikingos S01 E02
@@ -128543,6 +128551,22 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/277211.mp4
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/277277.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Dexter: Resurreccion S01 E10" tvg-logo="https://image.tmdb.org/t/p/w300/gtFDFc5AJ3WvGhBwUs7bpRb0Rra.jpg" group-title="→ SERIES CRIMEN ←",Dexter: Resurreccion S01 E10
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/277368.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Dexter: Resurreccion S02 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iOxWqj1jM5ROPvlfKYHqvONdqVi.jpg" group-title="→ SERIES CRIMEN ←",Dexter: Resurreccion S02 E01
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289058.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dexter: Resurreccion S02 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oRr8xKcJvgFihuQWRmrszL85kt7.jpg" group-title="→ SERIES CRIMEN ←",Dexter: Resurreccion S02 E02
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289059.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dexter: Resurreccion S02 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y19J9vASYTjIFHkZ8o2yJk6BoC0.jpg" group-title="→ SERIES CRIMEN ←",Dexter: Resurreccion S02 E03
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289060.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dexter: Resurreccion S02 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wqhcu689MQgvKSh277S7uqph9Cm.jpg" group-title="→ SERIES CRIMEN ←",Dexter: Resurreccion S02 E04
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289061.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dexter: Resurreccion S02 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a7Ofz6lgowoSVajts2FhhQOpNJK.jpg" group-title="→ SERIES CRIMEN ←",Dexter: Resurreccion S02 E05
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289062.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dexter: Resurreccion S02 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m0ld7n6wFaSuy6fEuSgE05oebtg.jpg" group-title="→ SERIES CRIMEN ←",Dexter: Resurreccion S02 E06
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289063.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dexter: Resurreccion S02 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gBcO1HESQJ1QU0E5sgwDzl7e4S1.jpg" group-title="→ SERIES CRIMEN ←",Dexter: Resurreccion S02 E07
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289064.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dexter: Resurreccion S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y82ku0Q8tL92e4HpghpNMdTTS8A.jpg" group-title="→ SERIES CRIMEN ←",Dexter: Resurreccion S02 E08
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289065.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Sol Negro S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kqbdohDUFUmrsz8LjcEwt78gtoC.jpg" group-title="→ SERIES CRIMEN ←",Sol Negro S01 E01
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/275046.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Sol Negro S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eVjkE8KIljLd79OwPJ1tFpJKjjY.jpg" group-title="→ SERIES CRIMEN ←",Sol Negro S01 E02
@@ -136227,6 +136251,50 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288899.mkv
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288900.mkv
 #EXTINF:-1 tvg-id="" tvg-name="The Blacklist S09 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Ar2Bqm6bjS2jxbRLG5XOPtJXIYH.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S09 E22
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288901.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Rp11qN4CjVwE4fVvlnyZ1yR8Ic.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E01
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289025.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tTDo5edcFedVN7vcPoj4REHbMw3.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E02
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289026.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fOt8E7OcPW3woyMOFc9ESEW4L42.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E03
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289027.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eUJ38mFtdSyDVIYNfoHvBF9xkPD.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E04
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289028.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bThMDQu3ntR3QT6NuRgjABnYMr1.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E05
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289029.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qEiKyXKN0u6k3un7e8x65fn7xmN.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E06
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289030.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a2PusVKJznZ1MBN7MwYukykBfU0.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E07
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289031.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5XeOmjbNVcseMCCuBSjwyHv7n3s.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E08
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289032.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6FkNx0Zlh8RP9In5T8j5T94rKai.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E09
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289033.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/raVqVljykOJA0Iv3YnUhrih3qH6.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E10
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289034.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/BgT47p3PDYYQ3fcf9srQQNaCEh.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E11
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289035.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4cTmKbFjpJ4wJgWhS9cUzFY3Jr6.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E12
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289036.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j0XQ72eCExcOBsMAcdiV06gzdSM.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E13
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289037.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1psB8qlXsqgbmZ2hyUFVu5dRKMY.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E14
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289038.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gocnQI6wywwq9TAOW7Yp1dMgCbd.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E15
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289039.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ohFtyYE6jSLxxl618Pi4O7lLpcL.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E16
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289040.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lF501E0Cn3CLdGkJoHjEqI0Ym9v.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E17
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289041.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sYqv60WrHBIAOHnHFrd7k4D5LLP.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E18
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289042.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3KGU8zu89Tb4pbwJvA7fmZYxxZP.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E19
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289043.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m9lbNeLOZiEL3JQ7nVlY2AiwSqX.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E20
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289044.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/70iVYcY70pOWGij1jEkJ4bAgdgs.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E21
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289045.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S10 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qOlHi2z7cGY9dY7RhhGaWIKnMgk.jpg" group-title="→ SERIES CRIMEN ←",The Blacklist S10 E22
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289046.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Acaramelados S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/moSHYdtQL1yVmIfJ2ZwBenXzxsb.jpg" group-title="→ DORAMAS ←",Acaramelados S01 E01
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/285452.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Acaramelados S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fWSRDiaxtCuLjlsXAixDrF05c9A.jpg" group-title="→ DORAMAS ←",Acaramelados S01 E02
@@ -136901,6 +136969,8 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288747.mkv
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288920.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Dragon Ball Super: Beerus S01 E09" tvg-logo="https://image.tmdb.org/t/p/w300/awTZtf7TA8ByKT5EjnkgTqY3Sa4.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Dragon Ball Super: Beerus S01 E09
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288956.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dragon Ball Super: Beerus S01 E10" tvg-logo="https://image.tmdb.org/t/p/w300/iaXyuQLBqht9yo6io77jGW4qOSe.jpg" group-title="→ SERIES ANIME Y ANIMACIÓN ←",Dragon Ball Super: Beerus S01 E10
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289056.mkv
 #EXTINF:-1 tvg-id="" tvg-name="VisionQuest S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zNV1OOF71fzTYand5duFx3uaWlE.jpg" group-title="→ SERIES MARVEL ←",VisionQuest S01 E01
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/286225.mkv
 #EXTINF:-1 tvg-id="" tvg-name="VisionQuest S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sPFlMWA0YzOfuwys7BumrOJP5HR.jpg" group-title="→ SERIES MARVEL ←",VisionQuest S01 E02
@@ -137327,6 +137397,80 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289007.mkv
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289008.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S03 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/37en6pF9wVcj3QQ57QriVfQy3Kn.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S03 E15
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289009.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rlt4dGDSfBuAdu8EiEjMQVj8DyY.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E01
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289066.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/waP0kpW1P1J7ysNucmCyaqbmKEN.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E02
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289067.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sI14o3I7ZHUZp2sXRIV9y33Juch.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E03
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289068.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zhQPrWeyGbaegfsk24IWkHDW29i.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E04
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289069.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pba9AJGGsdcPCc39VAqe0P9udIY.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E05
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289070.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kuKFjBAE3Hxavmah3UhAFSwFRLC.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E06
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289071.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aYxcvlr5nDSm3wvxhYgKSm28NUH.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E07
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289072.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z60nJsq4u55kif4bC8BLjehvguZ.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E08
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289073.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nw6YbqGZOf86M4qF3rjsGC7VI1z.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E09
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289074.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u1aff0CgyrASaZ9BBnHpNtneE3P.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E10
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289075.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2LoeqeIkujyzXu0jE7S37wvZ426.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E11
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289076.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pj4M62xroMvLdY8dBJmg7ZzU1uO.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E12
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289077.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gstl9PArAjjusMk5yqyfmMdeMp7.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E13
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289078.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cfQMdC30HJvxxlAJhAYIhD5B5dl.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E14
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289079.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S04 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pC3CpsgRIjdZdbTvaImEaAs3atL.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S04 E15
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289080.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ugU9oXdnI8x0gqZqOscOCb2tvjD.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E01
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289085.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gL230NvwEKB1o3gJUeqQiXsJdxa.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E02
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289086.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ab1yNl3q0X1w9o9tqXDXPIQ5N7J.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E03
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289087.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fizBjku3QHz1AdYam1cqDiNgD8w.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E04
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289088.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oMmKf4wXKsLgCa6VvyhI1JnwnHu.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E05
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289089.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ucfFRKlYOGNw8JNU0m7FVwKAoPL.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E06
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289090.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rVcnQVU9s9wKLLI9WrHXYArGWKq.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E07
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289091.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7DeI0Q52A9NtFbDGH7z8k7LKArG.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E08
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289092.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iF2WsBVOfgX2oVrYRiHUhfy4S1f.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E09
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289093.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mLSPL4QGohClAVTOBGAKsi9wRjg.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E10
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289094.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eiFZjVEc2Sjxe375Mc8A4WGvhc.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E11
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289095.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u2EYqP6nqdMKWTYICuVzadH7tFt.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E12
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289096.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/frmG2h8E7jgdkNJxYwG9Stjl8EH.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E13
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289097.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zpJInosTS85K2VL9Bd5jCGWqJaA.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E14
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289098.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/td5lwxDV6bV7kd1tjDMx2pinxuo.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E15
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289099.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E16" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9nHZdV1RiNyR9JRDua59L4ePURC.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E16
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289100.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E17" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hT1EZfl81LU02R5FveFtl6L222c.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E17
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289101.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E18" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b3xqjrWFPNNKgkgK8RmW3LMaoRx.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E18
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289102.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E19" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uCr90xWYFrKVbPmXMO7lfce1UIG.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E19
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289103.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E20" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1oKo7MOmXxcOTB4PQAXcBaXPkA.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E20
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289104.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E21" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c1GxtViBilhWyIOQ2pFq5ANDfXa.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E21
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289105.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nip Tuck S05 E22" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1v2e0leDNFda4lo7tH4A5oky7NO.jpg" group-title="→ SERIES DRAMA ←",Nip Tuck S05 E22
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289106.mkv
 #EXTINF:-1 tvg-id="" tvg-name="La herencia de Hope Hill S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5SgZGIhyoBfcZbzPonQWxqsdCXK.jpg" group-title="→ SERIES MISTERIO ←",La herencia de Hope Hill S01 E01
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/287746.mkv
 #EXTINF:-1 tvg-id="" tvg-name="La herencia de Hope Hill S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lM4opl31scPwX6DaN87kDXMQvCN.jpg" group-title="→ SERIES MISTERIO ←",La herencia de Hope Hill S01 E02
@@ -137651,6 +137795,8 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288750.mp4
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288922.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Nocturno S01 E08" tvg-logo="https://image.tmdb.org/t/p/w300/yuC2Nbpy6GcjgKQt2UsCHStyeB4.jpg" group-title="→ SERIES CRIMEN ←",Nocturno S01 E08
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288957.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Nocturno S01 E09" tvg-logo="https://image.tmdb.org/t/p/w300/fkSXNSwVIyLQKeIOFmXPJRE05JX.jpg" group-title="→ SERIES CRIMEN ←",Nocturno S01 E09
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289057.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Un reves inesperado S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y0ItvtlpBA2ni5E4uuUnljB4jxf.jpg" group-title="→ SERIES MISTERIO ←",Un reves inesperado S01 E01
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288142.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Un reves inesperado S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/29c8d8oL1RqyXZ8zBpwWFbLQY6w.jpg" group-title="→ SERIES MISTERIO ←",Un reves inesperado S01 E02
@@ -138431,3 +138577,19 @@ http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288978.mkv
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288979.mkv
 #EXTINF:-1 tvg-id="" tvg-name="Negocio letal S02 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iLBCClEwhYK3q3Z0bCDW1HbmUmT.jpg" group-title="→ SERIES ACCIÓN ←",Negocio letal S02 E08
 http://23.153.217.158:8080/series/935917692tv/a4gqcz4/288980.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hasta verlo con los ojos S01 E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zuUmphCdR0GK7XjPNjMUQe0hdCQ.jpg" group-title="→ SERIES CRIMEN ←",Hasta verlo con los ojos S01 E01
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289047.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hasta verlo con los ojos S01 E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jNus6AgaFJk0iNMU9i4lClklMb1.jpg" group-title="→ SERIES CRIMEN ←",Hasta verlo con los ojos S01 E02
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289048.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hasta verlo con los ojos S01 E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hmwWWpUVHnSbrHldZovwDvWa4vh.jpg" group-title="→ SERIES CRIMEN ←",Hasta verlo con los ojos S01 E03
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289049.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hasta verlo con los ojos S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zxaMh5IAcWHyeWa1bnCovp5X4s8.jpg" group-title="→ SERIES CRIMEN ←",Hasta verlo con los ojos S01 E04
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289050.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hasta verlo con los ojos S01 E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zZFN2LZE0jM6QSmZ4MVEqG4iTvs.jpg" group-title="→ SERIES CRIMEN ←",Hasta verlo con los ojos S01 E05
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289051.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hasta verlo con los ojos S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eCnllgqBTIEfTQ3VsYq4HkddSOK.jpg" group-title="→ SERIES CRIMEN ←",Hasta verlo con los ojos S01 E06
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289052.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hasta verlo con los ojos S01 E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pmRILS3wNO2Y4ytqwvaP3HbW29a.jpg" group-title="→ SERIES CRIMEN ←",Hasta verlo con los ojos S01 E07
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289053.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hasta verlo con los ojos S01 E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zloTo7LqBdiV5QBZsBOoEHJT43N.jpg" group-title="→ SERIES CRIMEN ←",Hasta verlo con los ojos S01 E08
+http://23.153.217.158:8080/series/935917692tv/a4gqcz4/289054.mkv
